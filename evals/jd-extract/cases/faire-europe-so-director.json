@@ -1,0 +1,44 @@
+{
+ "id": "faire-europe-so-director",
+ "split": "dev",
+ "input": {
+  "company": "Faire",
+  "title": "Europe Strategy & Operations Director",
+  "location": "London, UK / London, England, United Kingdom",
+  "url": "https://boards.greenhouse.io/faire/jobs/8912097002?gh_jid=8912097002",
+  "salary": "",
+  "jd": "About Faire \n\n Faire is a technology wholesale platform built on the belief that the future is local. Independent retailers around the globe collectively represent a multi-hundred-billion-dollar wholesale market that has historically been fragmented and offline. At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe. Picture your favorite boutique in town — we help them discover the best products from around the world to sell in their stores. With the right tools and insights, we believe that we can level the playing field so businesses can grow and local communities can thrive.\n\n We’re looking for smart, resourceful and passionate people to join us as we power the shop local movement. If you believe in community, come join ours.\n About this role \n\n We're looking for a strategic, analytical leader to drive growth and performance across our European and International business. In this role you'll personally own a high-impact portfolio of initiatives, doing the deep analytical work and driving execution yourself, while setting strategic direction and coaching a small team of individual contributors.\n\n You’ll connect the dots across product and go-to-market, using analytics, customer insights, and opportunity sizing to decide where we invest and how we execute. You’ll partner closely with Product, Operations, Revenue, and Data Science, and become a trusted advisor to senior leadership across the business.\n\n This is a player-coach role for someone who wants to shape strategy and also roll up their sleeves to deliver results. This role is based in London.\n\n What you’ll do \n\n \n Drive OKR attainment for the International team, owning strategy and execution for our company priorities\n\n Lead and develop a team of Strategy &amp; Operations ICs through coaching, prioritization, and vision setting\n\n Personally own key initiatives in Europe: identify opportunities that move company metrics, align cross-functional teams, remove roadblocks, and lead execution end to end\n\n Prioritize GTM and Product initiatives based on impact, strategic importance, and complexity, and partner with Data Science to build and refine the models that support those decisions\n\n Proactively identify opportunities that grow retailer lifetime value (LTV)\n\n Drive forecasting, performance monitoring, and metric decomps, and surface the insights that matter most to leadership\n\n Build effective, scalable operational processes and close operational gaps\n\n Build trusted relationships with key stakeholders across Product, Operations, Revenue, and leadership\n\n \n Qualifications \n\n \n 8+ years of experience in consulting, finance (investment banking or private equity), or analytical business operations roles\n\n Experience managing and developing people\n\n Some experience partnering with GTM and Product teams\n\n You are an exceptional creative problem solver. You can break down ambiguous problems and structure a path to an answer.\n\n You are analytical and comfortable with data. You have strong analytical thinking and SQL knowledge, or the willingness to learn it quickly.\n\n You have strong product and business intuition. You can place insights in the context of broader business goals.\n\n You are a scrappy, resourceful executor. When something needs to get done, you remove roadblocks and find a way to make it happen.\n\n You are highly collaborative and influence effectively through others\n\n You are a clear, structured communicator, both written and verbal\n\n You have a strong work ethic and an ownership mindset, and you stay calm and perform under pressure and tight deadlines\n\n You embrace the adventure and do whatever it takes to ensure success\n\n \n Salary Range \n\n London: the pay range for this role is £141,000 to £193,500 per year.&nbsp;\n\n This role will also be eligible for equity and benefits. Actual base pay will be determined based on permissible factors such as transferable skills, work experience, market demands, and primary work location. The base pay range provided is subject to change and may be modified in the future.\n Hybrid Faire employees currently go into the office 3 days per week on Tuesdays, Thursdays, and a third flex day of their choosing (Monday, Wednesday, or Friday). Additionally, hybrid in-office roles will have the flexibility to work remotely up to 4 weeks per year. Specific Workplace and Information Technology positions may require onsite attendance 5 days per week as will be indicated in the job posting.&nbsp;\n \n\n Why you’ll love working at Faire \n\n \n Flexible paid time off, plus company-wide recharge days\n\n Paid parental leave up to 16 weeks\n\n Comprehensive health coverage, with options varying by location\n\n Fertility and family-building benefits through Carrot, including a lifetime reimbursement allowance\n\n Mental health support and coaching through Modern Health\n\n Stipends to support your professional development, wellness, and work from home needs\n\n Employer-sponsored retirement plan, dependent on country of employment\n\n \n Faire was founded in 2017 by a team of early product and engineering leads from Square. We’re backed by some of the top investors in retail and tech including: Y Combinator, Lightspeed Venture Partners, Forerunner Ventures, Khosla Ventures, Sequoia Capital, Founders Fund, and DST Global. We have headquarters in San Francisco and Kitchener-Waterloo, and a global employee presence across offices in Toronto, London, and New York. To learn more about Faire and our customers, you can read more on our blog .\n\n &nbsp;\n\n Faire provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion, sex, national origin, age, disability, genetics, sexual orientation, gender identity or gender expression.\n\n Faire is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Accommodations are available throughout the recruitment process and applicants with a disability may request to be accommodated throughout the recruitment process. We will work with all applicants to accommodate their individual accessibility needs.&nbsp; To request reasonable accommodation, please fill out our Accommodation Request Form ( https://bit.ly/faire-form) \n\n Privacy \n\n For information about the type of personal data Faire collects from applicants, as well as your choices regarding the data collected about you, please visit Faire’s Privacy Notice (https://www.faire.com/privacy)"
+ },
+ "expected": {
+  "core_function": [
+   "Business Operations",
+   "Sales Strategy"
+  ],
+  "seniority": [
+   "Director"
+  ],
+  "people_mgmt_required": [
+   "Yes"
+  ],
+  "work_model": [
+   "Hybrid"
+  ],
+  "office_days": [
+   3
+  ],
+  "salary": {
+   "min": 141000,
+   "max": 193500,
+   "currency": "GBP",
+   "basis": "base"
+  },
+  "decision": "Apply",
+  "skip_reasons": [],
+  "fit_band": [
+   55,
+   85
+  ]
+ },
+ "notes": "Coaches a small team of ICs: allowed by the criteria.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded."
+}

@@ -1,0 +1,46 @@
+{
+ "id": "watershed-sales-ops-lead",
+ "split": "holdout",
+ "input": {
+  "company": "Watershed",
+  "title": "Sales operations lead",
+  "location": "London",
+  "url": "https://jobs.ashbyhq.com/Watershed/90b4d688-86b9-4954-9951-42f3d7c63762",
+  "salary": "",
+  "jd": "ABOUT WATERSHED\n\nWatershed https://watershed.com/ is the enterprise sustainability platform. Companies like Airbnb, Carlyle Group, FedEx, Visa, and Dr. Martens use Watershed to manage climate and ESG data, produce audit-ready metrics for voluntary and regulatory reporting including CSRD, and drive real decarbonization. We are looking for team members who love product-building, want to work hard at a mission-oriented startup, and will collaborate with us in shaping the culture of a growing team.\n\n\n\nWe have offices in San Francisco, New York, Denver, London, Paris, Berlin, Sydney, Mexico City, and remote team members across the US and Europe. We hope that you'll be interested in joining us!\n\n\n\n\nTHE ROLE\n\nWatershed is on a mission to help companies measure, reduce, and report their emissions. Our go-to-market organization continues to grow, with an emphasis on scale and deepening our presence in EMEA. We're looking for a hands-on operator to run sales operations for the region and build the tools & processes our sellers rely on.\n\n\n\nYou'll partner closely with EMEA sales leadership to drive the day-to-day operating rhythm of the team - forecasting, pipeline reviews, and planning - and dig into the data to identify risks and opportunities for growth.\n\n\n\nThis is a role for an operator who builds what they design and has already rewired their work around AI. Alongside the operating rhythm, your project work will be building AI agents, tools, and workflows that help our AEs, SDRs, and Solutions teams move our revenue metrics.\n\n\n\nThis position is based in our London office 4 days per week.\n\n\n\nYou will:\n\n - Partner closely with EMEA sales leaders to shape and execute our growth strategy in the region\n\n - Support headcount, territory, and quota planning for the region, including account ownership and territory governance\n\n - Own the EMEA forecasting process: run regular forecast and pipeline reviews, and inspect deals to improve predictability\n\n - Define and track the metrics that show how our revenue teams are performing, and turn them into clear recommendations for leadership\n\n - Be the go-to resource for our London office on Salesforce and our revenue tech stack\n\n - Build AI-first workflows and internal tools, with tools like Claude Code, that change how our sales teams work day to day\n\n\n\nYou have:\n\n - 6+ years of work experience, including 3+ years in Sales Operations, Revenue Operations, or GTM Operations at a high-growth B2B technology company\n\n - Direct experience supporting sales teams: you've run a forecast cadence, territory or quota planning, and the reporting behind a revenue number\n\n - Strong analytical skills, with hands-on experience building models and interpreting sales metrics\n\n - Hands-on experience with Salesforce: you build your own reports and dashboards. Bonus if you've owned administration, automation, or data model design\n\n - AI is already embedded in how you work. You've built AI workflows that other people use, not just prototypes\n\n - Strong communication skills: you turn data into clear recommendations for sales leadership and build trust across teams\n\n   \n\n\n\n\n\n   \n\nMust be willing to work from an office 4 days per week (except for remote roles)\n\nWatershed has hub offices in San Francisco, New York, London, and Mexico City and satellite offices in Denver, Sydney, Paris, and Berlin. Where we have offices, employees are expected to be in office for 4 days per week. Certain jobs are open to being remote and will be specifically noted on the jobs page and in the job description if so.\n\n\n\nWhat’s the interview process like?\n\nIt starts the same for every candidate: getting to know the team members through 1 to 2 conversations about Watershed, your experience, and your interests. Next steps can vary by role, but usual next steps are a skill or experience interview (e.g. a coding interview for an engineer, a portfolio review for a designer, deeper experience call for other roles) which leads to a virtual or in person interview panel. We prioritize transparency and lack of surprise throughout the process.\n\n\n\nWhat if I need accommodations for my interview?\n\nAt Watershed, we are dedicated to ensuring an inclusive recruitment process. We provide reasonable accommodations for candidates with disabilities, long-term conditions, mental health needs, religious observances, neurodivergence, or pregnancy-related support requirements. If you need assistance during your process, please contact your recruiter.\n\n"
+ },
+ "expected": {
+  "core_function": [
+   "Revenue Operations",
+   "Field Operations"
+  ],
+  "seniority": [
+   "Lead / Principal",
+   "Manager"
+  ],
+  "people_mgmt_required": [
+   "No",
+   "Unclear"
+  ],
+  "work_model": [
+   "Hybrid"
+  ],
+  "office_days": [
+   4
+  ],
+  "salary": {
+   "min": null,
+   "max": null,
+   "currency": null,
+   "basis": null
+  },
+  "decision": "Apply",
+  "skip_reasons": [],
+  "fit_band": [
+   55,
+   85
+  ]
+ },
+ "notes": "Four office days: not a reason to skip.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded."
+}

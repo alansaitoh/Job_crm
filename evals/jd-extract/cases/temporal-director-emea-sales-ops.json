@@ -1,0 +1,46 @@
+{
+ "id": "temporal-director-emea-sales-ops",
+ "split": "dev",
+ "input": {
+  "company": "Temporal",
+  "title": "Director, EMEA Sales Operations",
+  "location": "London, England",
+  "url": "https://jobs.ashbyhq.com/temporal/b8e8ea05-cb08-4d30-9c5e-63339611719c",
+  "salary": "$224K – $280K",
+  "jd": "About the Role\n\nWe're looking for a Director of EMEA Sales Operations to be the dedicated GTM Operations partner for our EMEA region. This role sits at the centre of EMEA's go-to-market motion, spanning New Logo, Growth, and Commercial/hybrid motions across a fast-growing, multi-country region.\n\n \n\nYou will partner directly with the VP of EMEA and the region's Account Executives, Business Development Reps, and Solutions Architects to deliver the insights, enablement, and processes that power territory design, quota allocation, pipeline and forecasting hygiene, and the region's operating cadence. Because EMEA spans many countries and time zones relative to global GTM Operations and Systems teams based in the US, this role requires someone who can operate with real autonomy, exercise judgment on what to escalate versus solve locally, and represent EMEA's specific needs (FSI and financial services-heavy Strategic accounts across UK/Ireland and DACH, multiple hybrid Commercial motions, territory splits across UK/Ireland, DACH, Nordics, and Southern Europe) back into Temporal's global GTM Operations function.\n\n \n\nWe're building a GTM Operations function that is AI-native from the ground up. We expect this leader to bring demonstrated experience using AI tools to accelerate analysis, surface insights, and scale operational work—not as a future aspiration, but as a core part of how they work today.\n\n \n\nResponsibilities\n\n - Serve as the dedicated Sales Operations partner for EMEA, supporting New Logo, Growth, and Commercial/hybrid motions across the region, and knowing when to solve locally versus escalate to global GTM Operations or Systems.\n\n - Partner with the VP of EMEA and regional sales leadership to deliver actionable insights on net-new pipeline generation, account penetration, and territory design.\n\n - Own pipeline visibility and forecasting hygiene across all EMEA motions, including large complex enterprise deals, consumption workload ramps, and Commercial/self-serve pipeline.\n\n - Conduct white-space and TAM analysis to identify high-propensity targets across EMEA's markets, with particular attention to the region's concentration of financial services, banking, and fintech accounts.\n\n - Identify process gaps across the region's hunting, growth, and hybrid motions, and partner with GTM Systems to scope and implement automation—including AI-assisted workflows that reduce manual effort and increase regional coverage.\n\n - Analyse regional sales performance (win/loss, deal velocity, conversion, quota attainment) across segments, and translate findings into clear recommendations for the VP of EMEA and regional leaders; leverage AI tools to accelerate analysis and surface patterns at scale.\n\n - Build and maintain Salesforce and Omni reporting and dashboards tailored to EMEA, supporting Strategic, Growth, and Commercial views (including CQA/Tiered account, SSU, and workload metrics specific to the region).\n\n - Support the region's full operating cadence: forecasting calls, QBRs, pipeline reviews, and account planning sessions, often prepping leadership with regional metrics ahead of cross-timezone reviews.\n\n - Drive annual and in-year planning for EMEA: capacity plans, territory carving and re-carving (including account transitions as reps' territories evolve), and quota allocation across New Logo, Growth, and Commercial.\n\n - Evaluate new market entry and partner with regional GTM leadership on market expansion priorities, including coverage models and impacts to org design.\n\n \n \n\nQualifications\n\n - Experience in Sales Operations, Revenue Operations, or Field Operations supporting a B2B enterprise or strategic sales organization in technology or software.\n\n - Proven track record supporting multiple sales motions at once: net-new logo hunting, growth/expansion within existing accounts, and self-serve or hybrid AE-assisted motions.\n\n - Demonstrated AI-native working style: hands-on experience using AI tools (e.g., ChatGPT, Gemini, Notion AI, or purpose-built GTM AI tools) to accelerate analysis, automate repeatable ops tasks, generate insights from large datasets, and improve the speed and quality of decision-making. We are not looking for theoretical familiarity—we want to see how AI is embedded in how you work today.\n\n - Deep experience across EMEA markets and fluency in the cultural and commercial similarities and differences across these markets.\n\n - Hands-on experience with building equitable territories, account scoring, quota allocation, and capacity modelling across a multi-country region.\n\n - Strong Salesforce expertise, including building scalable reports and dashboards across multiple sales motions and segments.\n\n - Highly analytical, with the ability to turn data into clear, actionable insights for regional sales leadership; comfortable pairing SQL, BI tools, and AI assistants to move faster and go deeper.\n\n - Strong cross-functional partner who can work effectively with regional sales and SA leadership, global GTM Operations, GTM Systems, and Marketing.\n\n - Comfortable presenting insights and recommendations to senior regional and global leadership.\n\n - Able to operate both strategically and tactically depending on business needs.\n\n - Bonus: experience operating in a consumption-based business, with a strong understanding of how usage impacts forecasting, pipeline, and quota planning for newly acquired and expanding accounts.\n\n - Bonus: experience evaluating or deploying AI-powered GTM tools (e.g., AI forecasting, account scoring, pipeline intelligence, or conversation intelligence platforms) and driving adoption across a regional sales team.\n\nTemporal Technologies is an Equal Opportunity Employer. Temporal Technologies does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, non-disqualifying physical or mental disability, national origin, veteran status, or any other basis covered by appropriate law. All employment is decided on the basis of qualifications, merit, and business need. We embrace and celebrate differences and diversity.\n\nTemporal is committed to providing access, equal opportunity, and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. If you need to request a reasonable accommodation, please let your Recruiter know so we can assist."
+ },
+ "expected": {
+  "core_function": [
+   "Revenue Operations",
+   "Field Operations",
+   "Sales Strategy"
+  ],
+  "seniority": [
+   "Director"
+  ],
+  "people_mgmt_required": [
+   "No",
+   "Unclear"
+  ],
+  "work_model": [
+   "Not Stated"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": 224000,
+   "max": 280000,
+   "currency": "USD",
+   "basis": "base"
+  },
+  "decision": "Apply",
+  "skip_reasons": [],
+  "fit_band": [
+   70,
+   95
+  ]
+ },
+ "notes": "Pay is only in the job board salary field, not the JD text.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded."
+}

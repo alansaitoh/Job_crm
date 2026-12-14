@@ -1,0 +1,55 @@
+{
+ "id": "frasers-junior-commercial-ops",
+ "split": "holdout",
+ "input": {
+  "company": "Frasers Group",
+  "title": "Junior Commercial Operations Manager",
+  "location": "Shirebrook, gb",
+  "url": "https://jobs.smartrecruiters.com/frasersgroup/744000164522604",
+  "salary": "",
+  "jd": "At Frasers Group we’re rethinking retail. Through digital innovation and unique store experiences, we’re serving our consumers with the world’s best sports, premium and luxury brands globally. As a leader in the industry, we’re elevating the retail experience for our consumers through our collection of established brands, including Sports Direct, FLANNELS, USC, Frasers, and GAME. \n Why join us?  \n Our vision -  we are building the planet’s most admired and compelling brand ecosystem \n Our purpose -  we are elevating the lives of the many with access to the world’s best brands and experiences \n At Frasers Group, we fear less and do more. Our people are forward thinkers who are driven to operate outside of their comfort zone to change the future of retail, embracing challenges along the way. The potential to elevate your career is massive, the experience unrivalled. To be able to make the most of it you need to live and breathe our principles: \n Own it and back yourself - Own the basics, own your role and own the result \n\n Think without limits - Think, think fast, think fearlessly \n\n Be relevant - Relevant to our people, our partners and the planet \n\n Are you ready to join the Fearless?\nThis role is based 5 days per week from our Shirebrook HQ \n\n \n Looking to start your career in Commercial Operations? \n This is a entry-level opportunity ideal for someone at the beginning of their career who is looking to develop commercial, analytical and supplier management experience. \n \n\n About the role \n You'll be the link between our commercial teams, our suppliers and our warehouse network. You'll make sure the right stock reaches the business at the right time and on the best commercial terms. You'll manage supplier relationships across the whole Group, plan stock in line with the business strategy, and help make our supply chain more efficient, compliant and sustainable.\n Key Responsibilities \n Supplier management and trading \n Manage the supplier base across Frasers Group, working with commercial management, suppliers, finance, warehouse teams and other key areas.\n Negotiate with suppliers to get the best commercial outcomes and service.\n Build strong, long-term supplier relationships based on performance and accountability.\n Stock planning and analysis \n Analyse stock and sales performance to plan the right stock into the business, in line with the Group's commercial strategy.\n Plan orders well ahead of product launches, brand campaigns and marketing activity.\n Spot risks and opportunities in stock levels and recommend actions to the commercial teams.\n Supply chain compliance \n Work with suppliers on delivery and packaging compliance so inbound deliveries become more efficient and sustainable.\n Keep EDI (Electronic Data Interchange) compliance in place across the supply chain, and fix issues with suppliers and internal teams.\n Check and validate supplier data so it is accurate, complete and ready to process through our systems.\nPlease note: this is a junior-level role designed for early-career candidates. Previous management experience is not required. \n\n\n\n Essential Skills \n A strong commercial mindset and confidence making business-critical decisions.\n Excellent communication and negotiation skills, with the ability to build strong relationships internally and with suppliers.\n Strong analytical skills and attention to detail, especially with stock, sales and supplier data.\n Good working knowledge of Microsoft Office, particularly Excel.\n The ability to prioritise a busy workload and deliver in a fast-paced retail environment.\n Desirable \n Experience in operations, logistics, merchandising or supply chain.\n Knowledge of EDI processes and supplier compliance standards.\n Experience in a multi-brand or large-scale retail business.\nAlong with your benefits package we also offer a wide range of perks for our colleagues: \n Frasers Champion -  Our employees are at the heart of our business and we ensure individuals are recognised every single month for their hard work. Frasers Champion is a peer nominated scheme where 8 winners will receive double their pay for a month where they have lived the Frasers Group values.  \n Retail Reconnect -  In order to build the planets most admired and compelling brand ecosystem, all employees must understand our business, product and customers. Each financial year, head office employees will gain insights by spending one to two days in one of our stores or the warehouse. The goal is to learn how the work you do impacts our teams on the frontline, and to bring ideas back to the office which will improve how we work. \n Fearless 1200 -  Fearless 1200 is our way of recognising our growth. It’s bold, ambitious, and designed to reward colleagues across the business for living our values and delivering impact. Fearless 1200 links how we perform to how we're rewarded – check out the video link to find out more -  https://www.youtube.com/watch?v=O0qmvJofMew   \n Employee Welfare  \n Frasers Fit -  Our Everlast Gyms Team are on a mission to make our workforce the best, and fittest on the planet! We run free gym classes for employees as well as discounted memberships to our clubs. Frasers Fit is our wellbeing programme which aims to support and improve colleagues Physical, Financial & Mental wellbeing. The app is accessible for every employee and includes training, nutrition and lifestyle advice- all completely free. \n Retail Trust -  We know that its not just about physical health, mental wellness is equally important which is why all of our employees get free access and support from the Retail Trust charity. This includes a 24 hour wellbeing helpline, wellness hub, counselling and financial/legal support. \n What’s next?  \n Our Recruitment Team will be reviewing applications and all candidates will receive a response, whether you are successful or unsuccessful. Shortlisted applicants may be asked to confirm a few key details before being booked in for a first stage interview with the Recruiter - this will be behaviourally focussed and centred around how you align with our Culture and Values. If successful we anticipate one or two further interview stages with the Hiring Manager/wider team which will be more technically focussed and could include a presentation/task so we can see your skills in action."
+ },
+ "expected": {
+  "core_function": [
+   "Other",
+   "Business Operations"
+  ],
+  "seniority": [
+   "Analyst"
+  ],
+  "people_mgmt_required": [
+   "No"
+  ],
+  "work_model": [
+   "Onsite"
+  ],
+  "office_days": [
+   5
+  ],
+  "salary": {
+   "min": null,
+   "max": null,
+   "currency": null,
+   "basis": null
+  },
+  "decision": "Skip",
+  "skip_reasons": [
+   "JUNIOR"
+  ],
+  "fit_band": [
+   0,
+   60
+  ]
+ },
+ "notes": "Entry-level, 5 days on site.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded.",
+ "label_changes": [
+  {
+   "date": "2026-12-12",
+   "change": [
+    "band"
+   ],
+   "why": "Eval run 1: JD is silent on management, and the skill says silent = Unclear, so Unclear is accepted. Skip cases: fit band set to the criteria's own rule (60 or lower)."
+  }
+ ]
+}

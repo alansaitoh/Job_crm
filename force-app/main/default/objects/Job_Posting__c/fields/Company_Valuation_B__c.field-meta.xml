@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Company_Valuation_B__c</fullName>
+    <description>Pulled from the parent Account. A Salesforce list view cannot show fields from a related object, so the company axis has to exist as a field on the posting itself to be usable as a column or a filter. Cross-object formula, so it stays in sync with the Account automatically.</description>
+    <externalId>false</externalId>
+    <formula>Account__r.Valuation_USD_B__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Company Valuation (USD B)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

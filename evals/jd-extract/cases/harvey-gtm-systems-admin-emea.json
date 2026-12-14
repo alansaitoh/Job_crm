@@ -1,0 +1,47 @@
+{
+ "id": "harvey-gtm-systems-admin-emea",
+ "split": "holdout",
+ "input": {
+  "company": "Harvey",
+  "title": "GTM Systems Administrator, EMEA",
+  "location": "London",
+  "url": "https://jobs.ashbyhq.com/harvey/cf7e31c1-d44a-4453-977c-c8270ad274bf",
+  "salary": "",
+  "jd": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\n\n\n\nROLE OVERVIEW\n\nHarvey is building a best-in-class go-to-market engine, and we're looking for a GTM Systems Administrator to join the GTM Systems team and help scale the systems that power both our pipeline and our customer experience. You'll take on a variety of projects across the full GTM lifecycle, from how we source, enrich, and route leads at the top of the funnel to how we support and engage customers through Zendesk and our Customer Success platforms. This is not a traditional RevOps or Salesforce admin role: we expect this person to work AI-first, using AI tools and agents to build, automate, and maintain systems that would traditionally require engineering support or manual admin work. Reporting to the Head of GTM Systems, you'll partner closely with Sales, Marketing, Support, and Customer Success to translate business needs into scalable, reliable systems that directly drive revenue and retention outcomes.\n\n\n\n\n\n\n\nWHAT YOU'LL DO\n\n - Work across a variety of projects on the GTM Systems team, with some sprints focused on top-of-funnel growth and others on support and customer success tooling, flexing to where the business needs you most.\n\n - Design and improve top-of-funnel systems including lead sourcing, enrichment, scoring, and routing, building enrichment workflows in Clay and across data providers (ZoomInfo, Cognism, Apollo, Clearbit, etc.) to power inbound and outbound pipeline.\n\n - Configure and optimize Zendesk as Harvey's primary support platform (ticket routing, triggers, automations, macros, SLA policies, agent workspace) and support adjacent CS platforms like Catalyst.\n\n - Contribute to Salesforce configuration across the funnel, including lead routing, scoring, lifecycle stages, and automation (Flows, validation rules, custom objects), and how data flows across Salesforce, marketing automation, support, and enrichment tools.\n\n - Use AI as a default working method: build and maintain AI agents, automations, and workflows (AI triage, copilots, agent-based enrichment, LLM-powered data quality checks) to eliminate manual admin work and extend what the systems team can ship without engineering support.\n\n - Integrate GTM and CS tools with Harvey's broader ecosystem (CRM, product data, internal tools, communication platforms) to ensure a unified view of the customer, and build reporting and dashboards that provide visibility into pipeline conversion, support performance, and customer health.\n\n - Maintain high data quality and compliance through deduplication, normalization, enrichment governance, and consent/opt-out handling, and document system architecture, workflows, and processes so everything scales as the company grows.\n\n\n\nWHAT YOU HAVE\n\n - 4-8+ years of experience in GTM Systems, RevOps, Growth Ops, Support Ops, or similar roles.\n\n - Strong proficiency in Salesforce (data modeling, Flows, lead routing, account hierarchy, reporting) plus hands-on experience administering Zendesk (routing, automations, triggers, SLA policies), or deep expertise in one with proven ability to ramp fast on the other.\n\n - Hands-on experience with Clay and at least one major enrichment/data provider (ZoomInfo, Cognism, Apollo, Clearbit, etc.), and experience with marketing automation platforms (Marketo, HubSpot, or similar).\n\n - Demonstrated AI fluency: you already use AI tools (Claude, ChatGPT, Clay AI, Zendesk AI, or similar) to build workflows, automate admin tasks, draft configurations, and troubleshoot, and you can point to concrete things you've shipped this way.\n\n - Strong systems thinking, with the ability to design and debug end-to-end data flows across tools, spanning both reactive support workflows and proactive growth motions.\n\n - A collaborative, team-first working style: comfortable operating in a pod, picking up varied projects, and working cross-functionally with Sales, Marketing, Support, Customer Success, and Operations. Highly organized and documentation-oriented, with a focus on scalable, maintainable systems.\n\n\nBONUS\n\n - Experience with Customer Success platforms (Gainsight, Catalyst) or Zendesk certification(s).\n\n - Experience building integrations using APIs, webhooks, or iPaaS tools (Workato, Zapier, MuleSoft), or integrating GTM systems with data warehouses (Snowflake, BigQuery).\n\n - Experience building or deploying AI agents in production (e.g., agentic prospecting, AI ticket triage, health-score automation)\n\n - Working knowledge of SQL and/or scripting (Python, JavaScript) for data workflows.\n\n - Background in high-growth or early-stage environments where systems are built from the ground up.\n\n\n\n\nDEPENDING ON YOUR LOCATION, AN APPLICANT PRIVACY NOTICE MAY APPLY TO YOU. YOU CAN FIND ALL OF OUR APPLICANT PRIVACY NOTICES HERE https://harveyai.notion.site/Harvey-Candidate-Privacy-Notices-319ac3fcdd7a803bb807d5094f249922?pvs=74.\n\n\n\n#LI-SH1\n\n\n\nWe are an AI company and we use AI to improve all of our processes, including in the recruitment process. While we do use AI to help improve efficiency in our recruitment process, we do not rely on AI to make any automated decisions and ensure that a human reviews AI output.\n\nHarvey is an equal opportunity employer and does not discriminate on the basis of race, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition, or any other basis protected by law.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made by emailing accommodations@harvey.ai"
+ },
+ "expected": {
+  "core_function": [
+   "GTM Engineering",
+   "Revenue Operations"
+  ],
+  "seniority": [
+   "Unclear",
+   "Manager",
+   "Senior Analyst"
+  ],
+  "people_mgmt_required": [
+   "No",
+   "Unclear"
+  ],
+  "work_model": [
+   "Not Stated"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": null,
+   "max": null,
+   "currency": null,
+   "basis": null
+  },
+  "decision": null,
+  "skip_reasons": [],
+  "fit_band": [
+   35,
+   80
+  ]
+ },
+ "notes": "AI-first systems admin. Borderline between CRM admin and GTM engineering. Decision ungraded.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded."
+}

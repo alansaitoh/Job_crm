@@ -1,0 +1,57 @@
+{
+ "id": "sportradar-pricing-analyst",
+ "split": "dev",
+ "input": {
+  "company": "Sportradar",
+  "title": "Pricing Analyst",
+  "location": "London, gb",
+  "url": "https://jobs.smartrecruiters.com/sportradar/744000162288239",
+  "salary": "",
+  "jd": "We’re the world’s leading sports technology company, at the intersection between sports, media, and betting. More than 1,700 sports federations, media outlets, betting operators, and consumer platforms across 120 countries rely on our know-how and technology to boost their business.\nThe  Pricing Analyst  is the quantitative engine behind the pricing function — answering  \"how much\"  and  \"what if\"  by building the financial, revenue, and ROI models that operationalize pricing strategy. As a key partner to commercial, product, and strategy teams, you will help shape how Sportradar's products and services are valued and monetised.\n You will work across large, multi-product revenue and operational datasets, using modern AI and analytics tooling to turn data into pricing decisions at speed, while setting the standard for modelling rigour across the team. Through deep analytical expertise and an understanding of the sports betting ecosystem, you will directly influence revenue growth, profitability and decisions across the business.\n THE CHALLENGE \n Build and maintain financial revenue and ROI models that translate pricing strategy into commercial decisions.  \n Analyze large, multi-product revenue and operational datasets to surface pricing, margin, and profitability insights.  \n Apply AI and advanced analytics tooling to accelerate modeling, scenario analysis, and data exploration.  \n Own and maintain global pricing structures and price lists across Sportradar's products, content, and commercial offerings.\n Develop scenario modeling and pricing impact analysis to evaluate commercial opportunities and support strategic pricing decisions.\n Support content and product valuation, including ROI assessment for content acquisition and new products.  \n Provide business case, revenue, and ROI modeling support for new commercial initiatives, product launches, and strategic investments across Sportradar's betting and sports data portfolio.\n Partner with the Revenue Strategy team to ensure models reflect strategy and policy.\n ABOUT YOU \n Degree in Finance, Economics, Mathematics, Statistics, Engineering, or related quantitative field. \n 3+ years in financial modeling, pricing analytics, data analysis, or commercial finance. \n Demonstrated experience in financial revenue modeling and ROI modeling.  \n Strong AI skills — practical use of advanced analytics tools to accelerate analysis, modeling, and insight generation.  \n Proven ability to analyse large revenue and operational datasets and translate them into actionable recommendations.  \n Advanced Excel and financial modeling skills; proficiency in SQL and analytics/BI tools (Python or R a strong plus). \n Professional experience in the sports betting/gaming industry is strongly preferred, with experience in betting products, sportsbook technology, sports data solutions or B2B data/SaaS environments is considered a significant advantage.\n Key Success Metrics   \n Pricing model adoption and commercial impact\n Speed and quality of pricing recommendations\n Accuracy of content valuation \n OUR OFFER: \n A collaborative environment with colleagues from all over the world (Offices in Europe, Asia and US) including various social events and teambuilding. \n Flexibility to manage your workday and tasks with autonomy. \n A balance of structure and autonomy to tackle your daily tasks. \n Vibrant and inclusive community, including Women in Tech and Pride groups which welcome all participants. \n Global Employee Assistance Programme. \n Calm and Reulay app (leading well-being apps designed to support focus, quality rest, mindfulness, and long-term mental resilience). \n Online training videos. \n Flexible working hours.\n While we appreciate the flexibility and benefits of working from home, we strongly believe that coming together in person fosters stronger connections, encourages collaboration, and drives innovation—both as individuals and as a company. The energy, shared ideas, and team support we experience in the office strengthen the foundation of our success and culture. For this reason, we are an office-first business operating on a fully on-site model, with team members working in the office five days a week to build relationships, exchange ideas, and grow together. \n OUR RECRUITMENT PROCESS:  \n Initial Screening : A quick chat with our Talent Acquisition Partner to understand your background and expectations. \n Two Hiring Team Interviews : Meet with the Hiring team and Hiring Manager to dive into your expertise, as also discuss team fit. \n Final Steps : Receive feedback and, if successful, an offer!\n\nThe minimum monthly salary for this position is according to the Collective Bargaining Agreement. Overpayment will be considered depending on qualifications and working experience. \n At Sportradar, we celebrate our diverse group of hardworking employees. Sportradar is committed to ensuring equal access to its programs, facilities, and employment opportunities. All qualified applicants will receive consideration for employment without regard to age, race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran. We encourage you to apply even if you only meet most of the requirements (but not 100% of the listed criteria) – we believe skills evolve over time. If you’re willing to learn and grow with us, we invite you to join our team!"
+ },
+ "expected": {
+  "core_function": [
+   "Pricing"
+  ],
+  "seniority": [
+   "Analyst",
+   "Senior Analyst"
+  ],
+  "people_mgmt_required": [
+   "No",
+   "Unclear"
+  ],
+  "work_model": [
+   "Onsite"
+  ],
+  "office_days": [
+   5
+  ],
+  "salary": {
+   "min": null,
+   "max": null,
+   "currency": null,
+   "basis": null
+  },
+  "decision": "Skip",
+  "skip_reasons": [
+   "JUNIOR"
+  ],
+  "fit_band": [
+   0,
+   60
+  ]
+ },
+ "notes": "3+ years. Fully on site 5 days.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded.",
+ "label_changes": [
+  {
+   "date": "2026-12-12",
+   "change": [
+    "mgmt",
+    "band"
+   ],
+   "why": "Eval run 1: JD is silent on management, and the skill says silent = Unclear, so Unclear is accepted. Skip cases: fit band set to the criteria's own rule (60 or lower)."
+  }
+ ]
+}

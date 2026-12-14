@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Last_Seen__c</fullName>
+    <description>Most recent run that still saw the posting. Lets you spot closed roles.</description>
+    <externalId>false</externalId>
+    <label>Last Seen</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

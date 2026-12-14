@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Posting_Total_Score__c</fullName>
+    <description>Total score from the linked job posting.</description>
+    <externalId>false</externalId>
+    <formula>Job_Posting__r.Total_Score__c</formula>
+    <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
+    <label>Posting Total Score</label>
+    <precision>18</precision>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+</CustomField>

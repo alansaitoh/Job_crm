@@ -1,0 +1,58 @@
+{
+ "id": "monzo-so-manager-madrid",
+ "split": "holdout",
+ "input": {
+  "company": "Monzo",
+  "title": "Strategy & Operations Manager",
+  "location": "Madrid / Barcelona / Dublin / Madrid",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8438007",
+  "salary": "",
+  "jd": "🚀 We’re on a mission to make money work for everyone. \n\n We’re waving goodbye to the complicated and confusing ways of traditional banking.\n\n After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp; personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and&nbsp; combine their pensions with us.&nbsp;\n\n With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!\n\n We’re not only about selling products - we want to solve problems and change lives through Monzo.\n\n \n &nbsp;\n 📍Madrid, Spain | 💰€73,500 - €90,000 + Incentive Awards tied to your performance + benefits | Hear from the team ✨\n\n ⭐ About the team: \n\n This is a unique opportunity to shape Monzo’s international expansion strategy and play a key role in launching borrowing the next generation of markets. Sitting at the intersection of borrowing, operations, and execution, you’ll help identify where Monzo expands next and define how we successfully enter and scale credit in new geographies.\n\n As a Borrowing Strategy &amp; Operations Manager, you’ll lead high-impact work across market assessment, customer and competitive insights, local borrowing strategy, regulatory setup, and launch execution. You’ll work closely with senior stakeholders across Borrowing, Engineering, Finance, Compliance, Marketing, Legal and Risk&nbsp; to solve complex problems and build scalable market-entry playbooks. We’re looking for someone with strong credit expertise, structured problem-solving skills and a bias for execution - someone excited by the challenge of building new markets from the ground up in a fast-moving, highly regulated environment.\n\n 🔑You’ll play a key role by… \n\n \n Setting the vision for borrowing local features, understanding how it connects to Monzo’s expansion goals\n\n Building the local borrowing proposition with world-class customer experiences in mind, understanding the full credit lifecycle of a customer\n\n Defining, prioritising, and communicating short, mid, and long-term project goals for the product and market\n\n Working with the borrowing collective and with marketing to create a high-conversion funnel and offering acceptance rate\n\n Ensuring high customer satisfaction related to understanding and experience within the borrowing products segment\n\n Establishing reliable and reputable third-party partnerships and regulators\n\n Ensuring zero tolerance of any compliance issue or breach of regulatory requirements\n\n \n 🤩 We’d love to hear from you if… \n\n \n Experience building products and/or features in retail or business borrowing\n\n Broad knowledge of risk management principles\n\n You have experience from a top-tier management consultancy, investment firm, strategy team, and/or a high-growth international fintech or technology company\n\n You’ve worked on launching or scaling credit products and operations within European markets\n\n You have strong knowledge of credit products, local banking infrastructure, and financial operations in EU\n\n You’re highly analytical and data-driven, with experience using data to define opportunities, prioritise initiatives, measure impact, and support decision-making\n\n You’re able to break down complex, ambiguous problems into clear frameworks and actionable plans\n\n You’re intellectually curious, commercially minded, and motivated by the opportunity to build and scale new markets from the ground up\n\n You’re an excellent communicator and storyteller, able to influence and align stakeholders around a common vision\n\n You’re humble, fast-learning, and excited by solving hard problems in a high-growth environment\n\n \n Not ticking every box? That’s totally okay! Studies show that women and people of colour might hesitate to apply unless they meet every single requirement. At Monzo, we’re dedicated to creating a diverse and welcoming team. If you’re passionate about this role and keen to learn and grow with us, we encourage you to apply— even if you don’t have everything that's listed just yet. Drop us your application, we’d love to hear from you!\n\n 🙌 What’s in it for you \n\n 💰A salary range of €73,500 - €90,000 + Incentive Awards tied to your performance\n\n 📍This role will have a hybrid working model, based in our Madrid office 2 - 3 days a week, however, you will be expected to travel to Monzo’s head offices in Dublin and/or London from time to time.\n\n ⏰ We offer flexible working hours and trust you to work enough hours to do your job well, and at times that suit you and your team.&nbsp;\n\n 🏝 Annual Leave - 38 days including public holidays\n\n 📚€1,200 learning budget each year to use on books, training courses and conferences.\n\n 🏥 Private healthcare scheme\n\n 💛 Wellbeing benefits: financial education, women’s and men’s health support, mental health benefits, including coaching and counselling\n\n 🌈 The application journey has 3 key steps&nbsp; \n\n \n Short call with a Monzo recruiter\n\n Video-call with the Hiring Manager\n\n Interview Loop: 3 x video-call interviews\n\n \n This process should take around 3-4 weeks - your schedule is really important to us, so we promise to be as flexible as possible!&nbsp;\n\n We have some guidelines on using Artificial Intelligence (AI) to ace an application and interview at Monzo. You can read them here .\n\n We’ll only close this role once we have enough applications for the next stage. Please submit your application as soon as possible to make sure you don’t miss out.&nbsp;\n\n If you're successful in applying for this role, we'll work with you to find a start date. In some cases, there might be a delay in when you can be released from your current role so that we can make sure things continue to run smoothly. We’ll be sure to communicate this with you and keep you updated.\n \n Equal opportunities for everyone \n\n Diversity and inclusion are a priority for us and we’re making sure we have lots of support for all of our people to grow at Monzo. At Monzo, we’re embracing diversity by fostering an inclusive environment for all people to do the best work of their lives with us. This is integral to our mission of making money work for everyone. You can read more in our blog , 2026 Diversity and Inclusion Report and 2025 Gender Pay Gap Report. \n\n We’re an equal opportunity employer. All applicants will be considered for employment without attention to age, ethnicity, religion, sex, sexual orientation, gender identity, family or parental status, national origin, or veteran, neurodiversity or disability status.\n\n If you have a preferred name, please use it to apply. We don't need full or birth names at application stage."
+ },
+ "expected": {
+  "core_function": [
+   "Business Operations",
+   "Other"
+  ],
+  "seniority": [
+   "Manager"
+  ],
+  "people_mgmt_required": [
+   "No",
+   "Unclear"
+  ],
+  "work_model": [
+   "Hybrid"
+  ],
+  "office_days": [
+   2,
+   3
+  ],
+  "salary": {
+   "min": 73500,
+   "max": 90000,
+   "currency": "EUR",
+   "basis": "base"
+  },
+  "decision": "Skip",
+  "skip_reasons": [
+   "PAY_BELOW"
+  ],
+  "fit_band": [
+   0,
+   60
+  ]
+ },
+ "notes": "Madrid version. 2-3 office days. Top EUR 90K = about GBP 77K.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded.",
+ "label_changes": [
+  {
+   "date": "2026-12-12",
+   "change": [
+    "mgmt",
+    "band"
+   ],
+   "why": "Eval run 1: JD is silent on management, and the skill says silent = Unclear, so Unclear is accepted. Skip cases: fit band set to the criteria's own rule (60 or lower)."
+  }
+ ]
+}

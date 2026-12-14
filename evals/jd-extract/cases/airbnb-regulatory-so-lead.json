@@ -1,0 +1,55 @@
+{
+ "id": "airbnb-regulatory-so-lead",
+ "split": "dev",
+ "input": {
+  "company": "Airbnb",
+  "title": "Regulatory Strategy and Operations Lead, Cities",
+  "location": "London, United Kingdom / Paris, France",
+  "url": "https://careers.airbnb.com/positions/8358646?gh_jid=8358646",
+  "salary": "",
+  "jd": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. \n The Community you will join: \n\n The Cities team leads the work necessary to implement the regulatory products and processes needed globally to comply with regulations, and does so in a manner that also sustainably supports Airbnb’s growth.\n\n The difference you will make: \n\n As a Regulatory Operations Lead, you will bring specialized experience in regulatory operations, expertise in team management and the ability to advise and guide cross-functional teams across geographies based on trends and observations to continuously evolve our long term strategy. You will lead with influence, build structure through ambiguity, and deliver innovation that enables scalable, elegant solutions.\n\n You will be responsible for driving the delivery of centrally run strategic programs, while also defining and executing localized strategies that play a key role in accelerating Airbnb's growth and retention efforts. You should be comfortable developing operational programs and processes, have experience navigating complex regulatory environments, and possess a keen eye for quality/detail that inspires the teams and individuals you work with to exceed expectations.&nbsp;&nbsp;\n\n A typical day:&nbsp; \n\n \n Lead the strategic development and execution of highly scalable regulatory programs across multiple jurisdictions, effectively communicating outcomes and insights to senior leadership.\n\n Lead end-to-end execution of complex regulatory programs, ensuring measurable outcomes, sustainable operations, and readiness to meet evolving legal requirements while ensuring Airbnb’s obligations are met with excellence.\n\n Manage a high performing team of individuals responsible for strategy and regulatory operations.\n\n Translate emerging regulatory trends into actionable business strategies for senior leadership.&nbsp;\n\n Partner with cross-functional technical partners to design solutions that enable proactive, automated compliance solutions.\n\n Identify and lead resolution of regulatory risks or incidents, coordinating with legal and policy counterparts to develop mitigation and escalation strategies.\n\n Influence cross-functional roadmaps and corporate strategy through deep expertise in regulatory frameworks.\n\n Serve as the primary liaison and operational architect for your jurisdictions, establishing operational rhythms and ensuring alignment among cross-functional stakeholders while maintaining comprehensive project documentation.\n\n Drive high-impact strategic projects aimed at enhancing efficiency and effectiveness while also aligning with broader business goals.\n\n Lead the strategic development and execution of scalable regulatory products and programs across multiple jurisdictions, effectively communicating outcomes and insights to senior leadership.\n\n Analyze data by running queries and creating dashboards to identify trends, surface anomalies, and perform the necessary investigation\n\n \n Your expertise:&nbsp; \n\n \n 10+ years of experience in regulatory operations, legal/policy compliance, consulting, project management, or related fields.\n\n Strong team management skills and the ability to coach and mentor direct reports.&nbsp;\n\n Ability to navigate ambiguity and lead multiple projects in a fast-paced and complex regulatory environment.\n\n Experience building scalable technical solutions and processes to mitigate regulatory risks.&nbsp;\n\n Experience designing and operationalizing regulatory workflows.\n\n Exceptional communication skills, with the ability to articulate complex regulatory information as applicable and required for varied audiences.\n\n Comfortable and skilled at regularly interfacing with, influencing and being a thought partner to senior management to inform strategy and decision-making, yielding positive outcomes.\n\n Strong stakeholder management and influencing skills, with a track record of aligning cross-functional teams to achieve business objectives.\n\n \n Our Commitment To Inclusion &amp; Belonging: \n\n Airbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply. \n How We'll Take Care of You: \n\n Our job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range shown below is annualized, is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits. \n United Kingdom Annual Pay Range £94,000 &mdash; £108,000 GBP &nbsp;\n\n Reasonable Accommodations: We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role. \n\n A Note on Recruiting Scams: Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @ airbnb.com or @ ext.airbnb.com email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing.&nbsp; We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb. \n\n &nbsp;"
+ },
+ "expected": {
+  "core_function": [
+   "Other"
+  ],
+  "seniority": [
+   "Lead / Principal"
+  ],
+  "people_mgmt_required": [
+   "Yes"
+  ],
+  "work_model": [
+   "Not Stated"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": 94000,
+   "max": 108000,
+   "currency": "GBP",
+   "basis": "base"
+  },
+  "decision": "Skip",
+  "skip_reasons": [
+   "MGMT_REQUIRED",
+   "ROLE_MISMATCH"
+  ],
+  "fit_band": [
+   0,
+   60
+  ]
+ },
+ "notes": "",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded.",
+ "label_changes": [
+  {
+   "date": "2026-12-12",
+   "change": [
+    "band"
+   ],
+   "why": "Eval run 1: JD is silent on management, and the skill says silent = Unclear, so Unclear is accepted. Skip cases: fit band set to the criteria's own rule (60 or lower)."
+  }
+ ]
+}

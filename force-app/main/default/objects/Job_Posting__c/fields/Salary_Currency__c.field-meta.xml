@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Salary_Currency__c</fullName>
+    <description>Currency of the stated range. Kept separate from the amounts so a GBP range is never compared against a EUR one by mistake.</description>
+    <externalId>false</externalId>
+    <label>Salary Currency</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>GBP</fullName><default>false</default><label>GBP</label></value>
+            <value><fullName>EUR</fullName><default>false</default><label>EUR</label></value>
+            <value><fullName>USD</fullName><default>false</default><label>USD</label></value>
+            <value><fullName>SEK</fullName><default>false</default><label>SEK</label></value>
+            <value><fullName>DKK</fullName><default>false</default><label>DKK</label></value>
+            <value><fullName>CHF</fullName><default>false</default><label>CHF</label></value>
+            <value><fullName>Other</fullName><default>false</default><label>Other</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

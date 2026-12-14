@@ -1,0 +1,58 @@
+{
+ "id": "pinterest-manager-revops-order-mgmt",
+ "split": "dev",
+ "input": {
+  "company": "Pinterest",
+  "title": "Manager I, Revenue Operations",
+  "location": "Dublin, Ireland / Dublin, IE",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8282903",
+  "salary": "",
+  "jd": "About Pinterest: \n\n Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.\n\n Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&nbsp; flexibility to do your best work. Creating a career you love? It’s Possible.\n\n At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.\n\n Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here .\n As Manager I, Revenue Operations (Order Management), you will lead a team that oversees the regional end to end order fulfillment process, ensuring accuracy,efficiency, and exceptional customer service. You’ll build strong partnerships with cross‑functional teams to scale processes that drive revenue through flawless order execution and support growth opportunities. Focus areas include policy and data integrity, SLA‑driven case/queue management, and continuous improvement across workflows, tools, and vendor/outsourced operations.&nbsp;&nbsp;\n\n What you’ll do: \n\n \n Own the end-to-end order lifecycle, delivering accurate and timely orders.\n\n Lead, mentor, and develop a high‑performing team with clear goals, regular coaching/reviews, and a culture of accountability and excellence.\n\n Design and run case and queue management to consistently meet or exceed SLAs and customer expectations.\n\n Serve as the point of escalation for complex orders, exceptions, and policy approvals; drive root‑cause fixes to prevent recurrence.\n\n Drive data-driven accountability and strategic insights by developing, monitoring, and analyzing key operational metrics to identify performance trends, optimize processes, and enable informed decision-making across cross-functional teams\n\n Partner with Sales Strategy, Revenue Operations, and Sales to improve order experience and policy clarity, while driving prioritized process and automation enhancements that boost efficiency, quality, and compliance.\n\n Establish and maintain SOPs, playbooks, and training; ensure compliance with accounting policy, revenue recognition readiness, and internal controls.\n\n Standardize reporting to measure team and inform decisions, evaluate and share key insights regularly\n\n \n &nbsp;\n\n What we’re looking for: \n\n \n Our PinFlex future of work philosophy for this role in our Accounting organization requires this role to visit a Pinterest office for collaboration up to 2 times per month.&nbsp;\n\n A demonstrable background in global people management that is aligned with our mission and core values.\n\n Deep knowledge of Order Management and Quote‑to‑Cash systems and workflows, including CPQ, pricing, order orchestration and revenue recognition, supported by ERP/CRM platforms and reporting tools.\n\n Extensive experience in Order Processing and Quote to Cash operations.&nbsp; Preferably with experience in internet advertising.&nbsp;\n\n Innovative and creative thinker with demonstrated ability to express complex ideas in a clear and concise manner.\n\n Exceptional leader with a verifiable track record of operational rigor by evaluating complex issues from multiple perspectives and performing extensive quantitative analysis.\n\n Bachelor’s degree in a relevant field or equivalent experience\n\n Minimum 5 years of experience in revenue operations or similar team at a global organization with 2+ years in leadership\n\n \n \n\n\n\n Relocation Statement: This position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model.\n\n &nbsp;\n\n In-Office Requirement Statement: \n\n \n We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.\n\n This role will need to be in the Dublin office for in-person collaboration ~2 times/month.\n\n\n\n \n #LI-HYBRID\n\n #SL2\n At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.\n\n Information regarding the culture at Pinterest and benefits available for this position can be found here . \n Location based applicants €69.083 &mdash; €120.895 EUR Our Commitment to Inclusion: \n\n Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete&nbsp; this form for support. \n &nbsp; \n By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire."
+ },
+ "expected": {
+  "core_function": [
+   "Revenue Operations",
+   "Deal Desk",
+   "Other"
+  ],
+  "seniority": [
+   "Manager"
+  ],
+  "people_mgmt_required": [
+   "Yes"
+  ],
+  "work_model": [
+   "Hybrid",
+   "Fully Remote"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": 69083,
+   "max": 120895,
+   "currency": "EUR",
+   "basis": "base"
+  },
+  "decision": "Skip",
+  "skip_reasons": [
+   "MGMT_REQUIRED",
+   "ROLE_MISMATCH"
+  ],
+  "fit_band": [
+   0,
+   60
+  ]
+ },
+ "notes": "European thousands separator (69.083). Office up to 2 times a month.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded.",
+ "label_changes": [
+  {
+   "date": "2026-12-12",
+   "change": [
+    "band"
+   ],
+   "why": "Eval run 1: JD is silent on management, and the skill says silent = Unclear, so Unclear is accepted. Skip cases: fit band set to the criteria's own rule (60 or lower)."
+  }
+ ]
+}

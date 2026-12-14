@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Application_External_Id__c</fullName>
+    <description>Stable application key (company slug + role slug). External ID so the seed load and any re-run are idempotent.</description>
+    <externalId>true</externalId>
+    <label>Application External Id</label>
+    <length>120</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

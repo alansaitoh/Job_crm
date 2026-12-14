@@ -1,0 +1,50 @@
+{
+ "id": "pleo-tpm-revops",
+ "split": "dev",
+ "input": {
+  "company": "Pleo",
+  "title": "Technical Program Manager, Revenue Operations",
+  "location": "Lisbon / London / Madrid",
+  "url": "https://jobs.ashbyhq.com/pleo/13a96e9a-2a4b-43ef-b4eb-d417b48c4da8",
+  "salary": "",
+  "jd": "ABOUT PLEO\n\nAt Pleo, we believe that finance is the strategic force at the heart of how every business runs. When a finance team leads with its craft, they make better decisions and steer the business with more confidence. In order to do that, the busywork that comes with expense management needs to move out the way.\n\nThat’s why we built a spend management platform that streamlines the whole process, from employee spending to approvals and reconciliation. Finance teams get clarity and control of all the numbers and data in one place and employees get an experience that they actually enjoy.\n\nThe word “Pleo” in Greek means “more than you’d expect,” and that mindset has driven our growth since 2015 and our 40,000+ customers. Today we’re 750+ people from over 65 nationalities who take pride in understanding customer needs, turning complex problems into simple solutions, challenging the way things are done, and aiming for the highest outcome. We haven’t got everything figured out, but we’re committed to developing and delivering an experience as elevated as the craft of finance.\n\n\nABOUT THE ROLE\n\nWe're looking for a Technical Program Manager, Revenue Operations to join our Revenue Operations at Pleo. In this role, you'll help build the technical and operational infrastructure that enables Pleo’s revenue organisation to scale and be part of cross-functional programs as we scale Pleo's customer and revenue lifecycle. If you're excited about solving complex architectural challenges at the intersection of business systems and data and are passionate about SaaS, fintech, and modern Revenue Operations, then this is the opportunity for you!\n\n\n\n\nWHO YOU’LL BE WORKING WITH AND REPORTING TO \n\nYou’ll report to our Director of Revenue Operations and work closely with teams in Sales, Customer Success, Customer Experience, Marketing, and Customer Onboarding. Our team of Revenue Operations professionals is highly collaborative and dedicated to building a scalable, reliable, and connected revenue operating system. You’ll also have the chance to partner with teams across Product, Engineering, Data and Analytics, Business Systems, and Finance to ensure success.\n\n\n\n\nWHAT YOU’LL BE DOING\n\nAs a Technical Program Manager, Revenue Operations, you will:\n\n - Lead complex technical programs across the revenue technology ecosystem – from discovery and requirements definition through architecture design, implementation, UAT, launch, and post-launch adoption.\n\n - Translate requirements bidirectionally – turn complex commercial challenges into precise technical specs for Engineering and Data teams, while breaking down technical trade-offs, system dependencies, and risks for business stakeholders.\n\n - Drive revenue systems and CRM initiatives – optimize architecture and end-to-end data flows across lead-to-opportunity, sales-to-onboarding handoffs, renewal, churn risk, and billing operations.\n\n - Identify and eliminate technical and operational debt – architect future-state solutions rather than quick fixes, automating manual workflows and improving data integrity across critical revenue systems.\n\n - Champion modern automation and AI-enabled RevOps capabilities – integrate intelligent workflows, predictive customer health signals, and agent-based workflows to accelerate commercial productivity.\n\n \n\n\nWHAT YOU BRING \n\n\nYou’ll thrive in this role if you have:\n\n - 5+ years of Technical Program Management experience – a proven track record of managing complex technical programs involving multi-system integrations, data models, APIs, and technical dependencies.\n\n - A strong understanding of the SDLC and revenue mechanics – deep comfort with software development workflows (Agile/hybrid) paired with a solid grasp of the B2B revenue lifecycle (lead routing, pipeline, onboarding, retention, expansion).\n\n - System architecture fluency – the ability to challenge technical designs, evaluate failure scenarios, define sources of truth, and ensure long-term scalability.\n\n - Exceptional stakeholder management and influence – strong executive communication skills, high cross-functional influence without direct authority, and the ability to lead governance, risk tracking, and UAT.\n\n - Experience with HubSpot or another enterprise CRM, modern data warehouses (SQL querying), CPQ/billing tools, or integration middleware.\n\n - A background in SaaS, fintech, payments, spend management, or a high-growth digital environment.\n\n \n\n\nWHY IS THIS ROLE A GOOD FIT FOR YOU\n\nThis role is a good fit for you if:\n\n - You love being the technical bridge between revenue leaders and software/data engineers, translating strategy into scalable technical execution.\n\n - You think in systems, data flows, and dependencies, and prefer fixing root causes rather than patching symptoms.\n\n - You want true ownership of strategic programs and enjoy driving them through technical delivery to measurable business adoption.\n\nThis role is not a good fit for you if:\n\n - Your TPM experience is primarily administrative (focused only on timelines, meeting notes, and status reports without understanding the underlying technical architecture).\n\n - You are uncomfortable discussing APIs, data schemas, integrations, and failure modes directly with engineers.\n\n - You need fully defined requirements handed to you rather than proactively untangling ambiguity and challenging assumptions.\n   \n   \n\n\nHOW YOU’LL DEVELOP IN THIS ROLE \n\nIn your first 6 months at Pleo, you’ll:\n\n - Map Pleo's revenue systems landscape, data flows, and sources of truth, taking ownership of active high-priority technical initiatives.\n\n - Collaborate with Product, Engineering, Data, and commercial leaders to streamline requirements gathering, UAT, and release governance.\n\n - Grow your skills in scaling cutting-edge RevOps infrastructure, introducing automation and AI-enabled workflows as Pleo expands across markets.\n\n\n\n\nTHE LOCATION\n\n\nPlease note: We can hire on a hybrid or in-person set-up in any of the locations listed on the advert but you will need to be physically based in the country of your choice with a valid right to work. We are unable to offer visa sponsorship for this role in any of the listed locations.\n\n\n\n\nSHOW ME THE BENEFITS!\n\n\n\n - Your own Pleo card (no more out-of-pocket spending!)\n\n - Lunch is on us for your work days - enjoy catered meals or receive a lunch allowance based on your local office\n\n - Comprehensive private healthcare - depending on your location, coverage options include Vitality, Alan or Médis\n\n - 25 days of annual leave + public holidays (additional days may apply in select countries based on local standards).\n\n - For our Team, we offer both hybrid and fully remote working options\n\n - We use MyndUp to give our employees access to free mental health and well-being support with great success so far\n\n - Paid parental leave - we want to make sure that we're supportive of families and help you feel that you don't have to compromise your family due to work\n\n\n\nTHE INTERVIEW PROCESS\n\nWe want to ensure you are set-up for success and understand what will be expected of you. If your application is successful, our interview process is as follows:\n\n 1. Intro call: A 30-minute chat with our Talent Partner to discuss the role and your background.\n\n 2. Hiring Manager Interview: A 45-minute interview with the hiring manager to go deeper on your experience and how your profile fits the role.\n\n 3. Pleo Challenge: A take-home test followed by a 60-minute team interview. This is your opportunity to show us how you'd handle the day-to-day of the role (e.g., designing a programme, measuring impact, stakeholder communication).\n\n 4. Final Interview: A final interview with a Senior Leader\n\nTransparency is important to us so we also wanted to share some insights about what we’re looking for in applications to ensure you can set yourself up for success!\n\nLast time we hired for this role, we received a vast number applications but only a few were selected for an intro call. So"
+ },
+ "expected": {
+  "core_function": [
+   "GTM Engineering",
+   "Revenue Operations",
+   "Other"
+  ],
+  "seniority": [
+   "Manager",
+   "Unclear",
+   "Senior Manager"
+  ],
+  "people_mgmt_required": [
+   "No",
+   "Unclear"
+  ],
+  "work_model": [
+   "Hybrid",
+   "Onsite",
+   "Not Stated"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": null,
+   "max": null,
+   "currency": null,
+   "basis": null
+  },
+  "decision": null,
+  "skip_reasons": [],
+  "fit_band": [
+   30,
+   70
+  ]
+ },
+ "notes": "Technical programme management. Decision ungraded.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded."
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Posting_External_Id__c</fullName>
+    <description>SHA1 of the posting URL. A hash rather than the URL itself because URLs exceed the 255 character limit on an indexed text field.</description>
+    <externalId>true</externalId>
+    <label>Posting External Id</label>
+    <length>64</length>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

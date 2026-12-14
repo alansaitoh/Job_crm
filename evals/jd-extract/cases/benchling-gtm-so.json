@@ -1,0 +1,49 @@
+{
+ "id": "benchling-gtm-so",
+ "split": "dev",
+ "input": {
+  "company": "Benchling",
+  "title": "GTM Strategy & Operations",
+  "location": "London, England",
+  "url": "https://jobs.ashbyhq.com/benchling/ac6d50a7-8a73-43ab-98ac-591bcca1742b",
+  "salary": "",
+  "jd": "We are rebuilding biotech for the AI era.\n\nWhen a breakthrough is delayed, the world waits. Getting a molecule from discovery to patients, or a crop from lab to field, involves thousands of slow, manual, disconnected steps. AI has the potential to change this, compressing decades of R&D work into years. But that only happens when clean, structured scientific data and AI are built into how science gets done.\n\nBenchling is the AI platform for biotech R&D. Scientists use Benchling to design experiments, capture structured data, and run AI agents and models directly in their workflows. Over 200,000 scientists around the world trust Benchling to power their most important work, from academic labs to Sanofi, Moderna, and more than half of the world's top 50 biopharma.\n\nWe’re building an AI scientist for our customers. We can’t do that if we haven’t built the muscle ourselves. AI fluency is the foundation we build on; it's core to how we work, and we're committed to helping every new hire integrate it into their day-to-day. As part of our interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about and use AI to drive impact in your role. Feel free to reference any tools, platforms, or workflows you use today.\n\n\n\n\n\n\nROLE OVERVIEW\n\n Benchling is looking for a GTM Strategy & Operations lead to drive high-impact global initiatives, while providing in-region operational and analytical leadership and support for EMEA. Reporting to the Head of RevOps and partnering directly with sales leadership, you'll own the operating cadence that keeps the business running — from annual planning and capacity modeling to forecasting, pipeline health, and quarterly business reviews. You'll also shape how AI gets applied across the GTM org, identifying high-impact use cases and driving adoption. This is a highly cross-functional role: you'll work closely with Marketing, Strategic Finance, Sales Enablement, Deal Desk, and Business Intelligence to turn data into decisions. We're looking for someone who thrives on ambiguity, is comfortable owning a full operating rhythm end to end, and wants to have a direct hand in how Benchling scales its go-to-market motion\n\n\nRESPONSIBILITIES\n\n Report directly to the Head of RevOps and partner closely with sales leadership on planning, prioritization, and execution\n\n - Lead Sales Operations for the EMEA region, from owning annual planning to running the day-to-day operating cadence\n\n - Build sales capacity, coverage, and quota models that align hiring plans with revenue targets\n\n - Size and segment the addressable market to inform territory design, whitespace analysis, and account prioritization; design and maintain territory planning\n\n - Drive the sales forecasting methodology, delivering a defensible quarterly view and improving accuracy over time\n\n - Own weekly pipeline reviews, forecast calls, and quarterly business reviews using data-driven insights to flag risks early and drive proactive decisions\n\n - Help drive the analytical rhythm of the business by owning performance reporting and analyzing data to generate meaningful insights and recommendations\n\n - Proactively drive operational efficiency and team productivity by continuously improving processes, tools, and reporting\n\n - Shape the GTM AI roadmap, from defining high-impact use cases, building or buying the right solutions, and ensuring successful adoption of new capabilities\n\n - Partner with cross-functional teams, including Marketing, Strategic Finance, Sales Enablement, Deal Desk, Technology & Systems, Business Intelligence, etc.\n\n - Drive various high priority cross-functional initiatives from ideation and planning, through execution\n\n\nQUALIFICATIONS\n\n - 8+ years in Sales Strategy & Operations, Revenue Operations, or related analytical/GTM roles,\n\n - A builder mentality, with a track record of repeatable and scalable systems and processes.\n\n - A self-starter who thrives in ambiguity and brings structured thinking to solve problems and drive results.\n\n - Advanced analytical skills with the judgment to turn data into a clear recommendation\n\n - Experience partnering cross-functionally with teams like Finance, Marketing, Enablement, and Product to drive shared initiatives\n\n - Excited by applying AI/automation to GTM workflows, with a bias toward pragmatic, high-impact use cases over novelty\n\n - Excellent written and verbal communicator who can flex between detailed analysis and executive-level narrative \n   \n   \n\nBenchling welcomes everyone.\n\nWe believe diversity enriches our team so we hire people with a wide range of identities, backgrounds, and experiences. \n\nWe are an equal opportunity employer. That means we don’t discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. We also consider for employment qualified applicants with arrest and conviction records, consistent with applicable federal, state and local law, including but not limited to the San Francisco Fair Chance Ordinance."
+ },
+ "expected": {
+  "core_function": [
+   "Sales Strategy",
+   "Revenue Operations",
+   "GTM Planning",
+   "Field Operations"
+  ],
+  "seniority": [
+   "Manager",
+   "Senior Manager",
+   "Unclear"
+  ],
+  "people_mgmt_required": [
+   "No",
+   "Unclear"
+  ],
+  "work_model": [
+   "Not Stated"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": null,
+   "max": null,
+   "currency": null,
+   "basis": null
+  },
+  "decision": "Apply",
+  "skip_reasons": [],
+  "fit_band": [
+   70,
+   92
+  ]
+ },
+ "notes": "EMEA in-region S&O partner, reports to Head of RevOps.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded."
+}

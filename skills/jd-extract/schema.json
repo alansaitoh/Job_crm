@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "jd-extract output v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["core_function", "seniority", "people_mgmt_required", "work_model",
+               "office_days", "primary_city", "salary", "role_scope", "evidence",
+               "fit_score", "decision", "skip_reasons", "fit_notes"],
+  "properties": {
+    "core_function": {"type": "string",
+      "enum": ["GTM Planning", "Revenue Operations", "Sales Strategy", "Field Operations",
+               "GTM Finance", "FP&A", "GTM Analytics", "Deal Desk", "Pricing",
+               "GTM Engineering", "Business Operations", "Other"]},
+    "seniority": {"type": "string",
+      "enum": ["Analyst", "Senior Analyst", "Manager", "Senior Manager",
+               "Lead / Principal", "Director", "Unclear"]},
+    "people_mgmt_required": {"type": "string", "enum": ["Yes", "No", "Unclear"]},
+    "work_model": {"type": "string", "enum": ["Fully Remote", "Hybrid", "Onsite", "Not Stated"]},
+    "office_days": {"type": ["integer", "null"], "minimum": 0, "maximum": 5},
+    "primary_city": {"type": ["string", "null"], "maxLength": 80},
+    "salary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min", "max", "currency", "basis", "quote"],
+      "properties": {
+        "min": {"type": ["number", "null"]},
+        "max": {"type": ["number", "null"]},
+        "currency": {"type": ["string", "null"],
+                     "enum": ["GBP", "EUR", "USD", "SEK", "DKK", "CHF", "Other", null]},
+        "basis": {"type": ["string", "null"], "enum": ["base", "ote", null]},
+        "quote": {"type": ["string", "null"], "maxLength": 300}
+      }
+    },
+    "role_scope": {"type": "array", "minItems": 2, "maxItems": 5,
+                   "items": {"type": "string", "maxLength": 300}},
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["seniority", "people_mgmt", "work_model"],
+      "properties": {
+        "seniority": {"type": ["string", "null"], "maxLength": 300},
+        "people_mgmt": {"type": ["string", "null"], "maxLength": 300},
+        "work_model": {"type": ["string", "null"], "maxLength": 300}
+      }
+    },
+    "fit_score": {"type": "integer", "minimum": 0, "maximum": 100},
+    "decision": {"type": "string", "enum": ["Apply", "Skip"]},
+    "skip_reasons": {"type": "array", "maxItems": 4,
+      "items": {"type": "string",
+                "enum": ["PAY_BELOW", "MGMT_REQUIRED", "JUNIOR", "ROLE_MISMATCH",
+                         "ENGINEERING_HEAVY", "LOCATION"]}},
+    "fit_notes": {"type": "string", "maxLength": 1500}
+  }
+}

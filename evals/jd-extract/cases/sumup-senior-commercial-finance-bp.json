@@ -1,0 +1,49 @@
+{
+ "id": "sumup-senior-commercial-finance-bp",
+ "split": "dev",
+ "input": {
+  "company": "SumUp",
+  "title": "Senior Commercial Finance Business Partner",
+  "location": "London, England, United Kingdom / Berlin, Germany / London, England, United Kingdom",
+  "url": "https://sumup.com/careers/positions/8690955002?gh_jid=8690955002",
+  "salary": "",
+  "jd": "About the team\n\n The Commercial Planning team sits at the heart of SumUp's commercial engine, turning complex data into the financial insight that shapes how we grow. We partner closely with Sales leaders and commercial teams to make sure our planning is accurate, proactive, and genuinely useful to the people making decisions.&nbsp;In this role, you’ll primarily support our Sales function, owning analytical and planning workstreams while acting as a trusted finance partner to Sales leadership. If you're energised by owning complex models, understanding what drives sales performance, influencing commercial decisions, and being the person stakeholders turn to when they need clarity, this is the role for you.\n\n What you'll do\n\n \n Own end-to-end revenue and customer acquisition budget (CAB) planning for acquisition channels, building scalable financial models, running scenario analyses, and delivering proactive performance insights to senior stakeholders\n\n Act as a primary finance business partner to Sales and commercial leaders, building trusted relationships, embedding financial models into decision-making, and using data to challenge assumptions and identify opportunities to improve performance\n\n Conduct deep-dive analyses at country, merchant category, and channel level to surface revenue risks and opportunities, and present findings clearly to senior, non-technical audiences\n\n Build business cases and product-level revenue forecasts to support existing and new product growth initiatives\n\n Contribute to the migration of commercial planning from spreadsheets to scalable forecasting tools, and help reduce manual effort in month-end reporting workflows\n\n Provide day-to-day guidance to an intern and/or analyst, helping them develop their skills and navigate complex analytical tasks\n\n \n You'll be great for this role if…\n\n \n You have experience acting as a primary finance business partner to Sales and commercial leaders, building trusted relationships, embedding financial models into decision-making, and using data to challenge assumptions and identify opportunities to improve performance\n\n Expert-level financial modelling skills, including multi-driver models and scenario analysis, with advanced proficiency in Excel or Google Sheets\n\n Proven ability to act as a trusted finance business partner, comfortable challenging and influencing Sales leaders and senior commercial stakeholders\n\n Working knowledge of SQL for data extraction and manipulation from large datasets\n\n Clear and structured communicator, able to translate complex analysis into sharp, actionable insight for senior non-technical audiences\n\n Comfort working in fast-moving environments where priorities shift, and structure is still being built\n\n \n Why you should join SumUp\n\n 🌎 Opportunity to work with a truly global, multicultural team from our central London Bridge location, wrapped in historic charm and modern flair. This involves an office-first setup\n\n 🌈 Commitment to Diversity and Inclusion: be part of a workplace that values and promotes diversity, fostering an inclusive environment where everyone's perspectives are respected and embraced\n\n 🚀 Enrolment onto our Virtual Stock Option programme: you will own a stake in SumUp's future success\n\n 🏖 Generous time off: enjoy 28 days of paid leave, plus bank holidays and special leaves\n\n 📚 A dedicated annual L&amp;D budget for attending conferences and/or advancing your career through further education\n\n 🏥 Health matters: private health insurance, including optical and dental\n\n 🚗 Life made easier: salary-sacrifice commuter benefits via Gogeta\n\n 💼 Financial security: retirement scheme (SumUp matches 7% when you contribute 5%)\n\n 🛡 Peace of mind: life insurance from MetLife for 2× your salary\n\n 🌴 Break4me: 1-month sabbatical after 3 years of service\n\n 🔗 Referral Bonus: earn additional rewards by referring talented individuals to join the SumUp team\n\n About SumUp\n\n Be empowered to do more that matters.\n\n At SumUp, we're on a mission to empower small businesses across the globe by providing simple and affordable tools that allow them to thrive. Today, over 4 million businesses in 39 markets rely on SumUp as their financial partner to manage payments, finance and customer relationships.\n\n Our commitment to small businesses is reflected in our diverse team of over 3,000 SumUppers from over 90 nationalities, united by global collaboration and an innovative mindset. Our core values lay the foundation for who we are and what we stand for, shaping our work culture and driving our success. We foster inclusivity and a continuous learning culture, providing a safe space for personal and professional growth. Our differences make us unique and strong as we strive to create an environment where everyone belongs and feels supported, no matter how they identify.\n\n SumUp is proud to be an Equal Employment Opportunity employer, actively seeking and embracing diversity in our workforce. We don't make hiring or employment decisions based on race, colour, religion or religious belief, ethnic or national origin, nationality, sex, gender, gender identity, sexual orientation, disability, age or any other basis protected by applicable laws or prohibited by company policy. Our commitment extends beyond recruitment to creating a safe and respectful workplace where harassment of any form is strictly prohibited. Discover more about our culture and opportunities on our careers website, and follow our journey on LinkedIn, Instagram, and TikTok.\n Job Application Tip \n\n We recognise that candidates feel they need to meet 100% of the job criteria in order to apply for a job. Please note that this is only a guide. If you don’t tick every box, it’s ok too because it means you have room to learn and develop your career at SumUp."
+ },
+ "expected": {
+  "core_function": [
+   "GTM Finance",
+   "FP&A"
+  ],
+  "seniority": [
+   "Manager",
+   "Senior Manager",
+   "Senior Analyst",
+   "Unclear"
+  ],
+  "people_mgmt_required": [
+   "No",
+   "Unclear"
+  ],
+  "work_model": [
+   "Onsite",
+   "Hybrid"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": null,
+   "max": null,
+   "currency": null,
+   "basis": null
+  },
+  "decision": "Apply",
+  "skip_reasons": [],
+  "fit_band": [
+   55,
+   85
+  ]
+ },
+ "notes": "'office-first setup' with no day count. 'EUR 2000' in the Berlin version is a benefit.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded."
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contact_External_Id__c</fullName>
+    <description>Lower-cased email address. External ID so the email sync can create a contact once and never duplicate it.</description>
+    <externalId>true</externalId>
+    <label>Contact External Id</label>
+    <length>120</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

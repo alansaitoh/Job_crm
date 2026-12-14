@@ -1,0 +1,55 @@
+{
+ "id": "notion-sales-so-manager-emea",
+ "split": "dev",
+ "input": {
+  "company": "Notion",
+  "title": "Sales Strategy and Operations Manager, EMEA",
+  "location": "Dublin, Ireland",
+  "url": "https://jobs.ashbyhq.com/notion/20490f51-73af-402e-b25c-47ee10b9b055",
+  "salary": "",
+  "jd": "WHO WE ARE\n\nNotion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\n\n\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.\n\n\n\n\nABOUT THE ROLE:\n\nIn this position, you'll play a crucial role in shaping our go-to-market strategy and driving data-informed decision-making within the EMEA region. This position sits at the intersection of sales, strategy, and operations, offering the opportunity to significantly impact Notion's growth trajectory. You'll work closely with sales leadership and cross-functional teams to optimize processes, deliver actionable insights, and support key strategic initiatives. You will report directly to the Head of Field Strategy & Operations.\n\n \n\nThis role will be based in Dublin. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days. \n\n \n\n\nWHAT YOU'LL ACHIEVE:\n\n - Partner with EMEA leadership team to define and drive strategy (e.g. territory mapping, long-term account planning, geographic expansion) and results for the region by conducting insightful analysis on local EMEA markets and customers\n\n - Support the regional rhythm of the business, including business reviews, forecasting, and pipeline management cadences. Ensure that our global operating priorities are executed thoughtfully locally balancing regional nuance with\n\n - Support regional sales leaders and sales teams in achieving their goals by providing actionable insights and visibility to sales performance metrics\n\n - Build reporting and presentations for EMEA sales leadership to update on the state of the business, both up and across the organization\n\n - Act as a partner to the EMEA sales team, providing hands-on operational support to drive deals forward and advising with decision-making\n\n - Enable smooth, efficient deal execution by supporting day-to-day deal operations, including opportunity hygiene, quote preparation, and coordination of approvals and internal handoffs, helping sellers navigate processes and remove friction throughout the deal lifecycle\n\n - Partner with the GTM Systems team to continuously enhance our sales technology stack to provide both a best-in-class experience for our sellers and a robust sales data environment\n\n - Work with cross-functional teams including Legal, Finance, Product, Marketing, etc. as the primary operational counterpart on behalf of the EMEA sales org\n\n - Maintain and embed global sales policies, processes, and procedures, driving discipline with regards to strategy execution\n\n - Support global planning process locally, including target setting, capacity modeling, territory carving, etc.\n\n - Surface on-the-ground observations and insights to global sales and RevOps leadership\n\n \n\n\nSKILLS YOU'LL NEED TO BRING: \n\n - 5+ years of strategy, operations, and analytics experience with a track record of driving growth - working in sales operations, preferably in a high-growth SaaS environment\n\n - Expertise to quickly drill down into the business funnel for outbound and inbound sales motions, and how that connects to revenue\n\n - Excellent analytical and quantitative modeling skills; ability to analyze and interpret data, provide actionable insights, and deliver measurable results\n\n - Expert proficiency with core sales tools (e.g. Salesforce, Gong, Outreach, etc.) and best practices for sales data management\n\n - Ability to apply AI-powered tools to accelerate analysis, uncover trends, and translate complex sales data into actionable business insights. Comfortable framing analytical questions, iterating on prompts, and validating AI-generated outputs with sound business judgment and rigorous data checks, while handling sensitive information responsibly\n\n - Strong collaborator, works well with stakeholders, gains trust, enjoys working with people\n\n - Demonstrates a senior presence and can convey complex information to executives clearly and concisely; can resolve tradeoffs. Effective communicator across levels and audiences\n\n - Hands on and proactive, with a builders mentality.\n\n - Maintaining high ownership mentality, demonstrated by developing projects of >6-12 months length\n\n - Notion power user or desire to learn -- prior Notion experience is not required, but you have the ability and desire to become a pro\n\n \n\nNotion is committed to providing highly competitive cash compensation, equity, and benefits. The compensation offered for this role will be based on multiple factors such as location, the role's scope and complexity, and the candidate's experience and expertise, and may vary from the range provided below. The estimated range for total on target earnings (including base salary and on target incentive pay) for this role is €111,000 - €130,000 per year.\n\n\n\nBy clicking “Submit Application”, I understand and agree that Notion and its affiliates and subsidiaries will collect and process my information in accordance with Notion’s Global Recruiting Privacy Policy https://notion.notion.site/Notion-Global-Recruiting-Privacy-Policy-fc3eb4e829354a26a2bb6fd5e289b550. https://dev.notion.so/a3ce416456924276a59de91bca740028?pvs=21\n\n\n\n#LI-Onsite\n\n\n\n\nA NOTE ON AI\n\nYou don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement — when that’s the case, we'll say so explicitly in the qualifications. People who thrive here don’t treat AI as a novelty. They use it to think better, and make their work easier for others to build on.\n\n\n\n\nEQUAL OPPORTUNITY & ACCOMMODATIONS\n\nWe hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and does not discriminate on the basis of any legally protected characteristic. Consistent with applicable law, we will consider for employment qualified applicants with arrest and conviction records. Notion provides reasonable accommodations during the application process; if you need one, please let your recruiter know.\n\n\n\nNotion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.\n\n\n\n"
+ },
+ "expected": {
+  "core_function": [
+   "Sales Strategy",
+   "Revenue Operations",
+   "Field Operations"
+  ],
+  "seniority": [
+   "Manager"
+  ],
+  "people_mgmt_required": [
+   "No",
+   "Unclear"
+  ],
+  "work_model": [
+   "Hybrid"
+  ],
+  "office_days": [
+   3
+  ],
+  "salary": {
+   "min": 111000,
+   "max": 130000,
+   "currency": "EUR",
+   "basis": "ote"
+  },
+  "decision": "Apply",
+  "skip_reasons": [],
+  "fit_band": [
+   55,
+   85
+  ]
+ },
+ "notes": "Anchor days Mon/Tue/Thu = 3. Range is OTE. Top EUR 130K = about GBP 110K, so the pay test passes.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded.",
+ "label_changes": [
+  {
+   "date": "2026-12-12",
+   "change": [
+    "mgmt"
+   ],
+   "why": "Eval run 1: JD is silent on management, and the skill says silent = Unclear, so Unclear is accepted. Skip cases: fit band set to the criteria's own rule (60 or lower)."
+  }
+ ]
+}

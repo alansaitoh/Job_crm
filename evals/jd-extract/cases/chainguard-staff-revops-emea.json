@@ -1,0 +1,46 @@
+{
+ "id": "chainguard-staff-revops-emea",
+ "split": "dev",
+ "input": {
+  "company": "Chainguard",
+  "title": "Staff Revenue Operations Manager, EMEA",
+  "location": "United Kingdom - Remote / Remote - US",
+  "url": "https://job-boards.greenhouse.io/chainguard/jobs/4726566006",
+  "salary": "",
+  "jd": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk.&nbsp;\n\nOur customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and Snowflake. \n\nChainguard is venture-backed by leading investors, including Amplify, IVP, Kleiner Perkins, Lightspeed Venture Partners, Mantis VC, Redpoint Ventures, Sequoia Capital, and Spark Capital.\n This role, in a nutshell: \n\n Our international business has moved past the proving stage. The teams, the sales motion and the early wins are in place across EMEA, but still very much being built out in META (Middle East and Africa) and APJ. The operational foundation now needs to scale with them. We are hiring a Senior Revenue Operations Manager to be the hands-on operator behind planning, forecasting, territory design, reporting and process quality for these regions.\n\n This is an individual contributor role with a broad remit. You will work directly with regional sales leadership, report into the Senior Director of Revenue Operations EMEA, and apply global standards and systems to the realities of selling across multiple countries, segments and time zones. You will also be the person who raises it when a global standard does not fit a region, with a proposal for what to do about it.\n\n What you will do \n\n Planning and territory design \n\n \n Support annual and in-year territory design for EMEA, META and APJ, using account potential, segment, language, legal entity and market maturity to build territories that are equitable and defensible.\n\n Support capacity and coverage modeling: headcount plans, ramp assumptions, quota allocation and productivity targets tied to the company financial plan. Set different assumptions for markets at different stages, such as an established EMEA business and an earlier-stage APJ business.\n\n Support sales compensation execution with global Sales Operations and Finance, including plan rollout, quota letters and accurate, on-time attainment reporting.\n\n \n Forecasting and reporting \n\n \n Support in running the forecast cadence for the regions you support: weekly pipeline inspection, forecast calls, roll-up accuracy and the written narrative for global sales and finance leadership.\n\n Drive the operating reporting rhythm: weekly performance, monthly business reviews, QBRs and regional inputs to Board materials.\n\n Own pipeline health and funnel analytics, including conversion by stage, segment, region and country, source and campaign contribution, and win/loss patterns. Identify what is driving each result and recommend what to change.\n\n \n Partnership with regional leadership \n\n \n Act as the revenue operations partner to regional sales leaders and their teams, joining leadership meetings and QBRs with data and recommendations that support fast decisions.\n\n Support leaders at different levels of business maturity and with different priorities, and give each the same standard of analysis and attention.\n\n Serve as one of the EMEA, META and APJ voices within global Revenue Operations, and keep regional requirements visible in global planning.\n\n \n Systems, data and process \n\n \n Maintain data integrity in Salesforce and the wider GTM stack, including account ownership, hierarchy, segmentation and the reporting fields that executive reporting depends on.\n\n Work with global GTM Operations on system and process changes, making sure regional needs are represented without fragmenting the global architecture.\n\n Maintain rules of engagement across regions, segments and teams, and resolve coverage and credit questions fairly and promptly.\n\n Bring region-specific requirements into process and reporting design, including data residency, GDPR and APAC privacy regimes, and local entity and currency considerations, working with Legal and Finance.\n\n Partner with Marketing, BDR, Customer Success, Finance and Legal to remove friction from the regional go-to-market process.\n\n \n What we are looking for \n\n Required \n\n \n 7+ years of Sales, Revenue or GTM Operations experience in high-growth Enterprise B2B SaaS.\n\n Experience with multi-country territory design, quota allocation and capacity planning. EMEA experience is essential, and exposure to META or APJ is a strong plus.\n\n Expert-level Salesforce skills, including reporting, data models and process design, and sound judgment about what belongs in the CRM and what does not.\n\n A record of running a forecast process that sales leaders trust, with measurable improvement in forecast accuracy.\n\n A strong analytical foundation: you can break an ambiguous problem into its parts and reach a recommendation you can defend.\n\n Clear communication across levels, from a front-line manager's pipeline question to an executive summary, without changing the underlying facts.\n\n Experience as a trusted operations partner to senior revenue leaders, including giving them unwelcome news when the numbers call for it.\n\n Comfort working inside a globally managed function: adopting global standards, pushing back where they do not fit, and avoiding regional fragmentation.\n\n Working knowledge of the modern GTM stack (for example Salesforce, Outreach, Gong, HubSpot, CPQ, and Sigma, Tableau or Looker) and the ability to learn new tools quickly.\n\n Comfort with international complexity: multiple currencies, legal entities, languages and privacy regimes, and a working day that spans several time zones.\n\n Willingness to travel across the regions and to the US for QBRs and planning cycles (1 - 2x per quarter)\n\n \n Nice to have \n\n \n Experience supporting public sector or regulated-industry go-to-market teams.\n\n SQL skills or experience building data models directly.\n\n Experience mentoring or informally leading analysts or junior operations staff.\n\n \n How success is measured \n\n \n Forecast accuracy improves and leadership relies on the regional roll-up.\n\n Territories and quotas are in place on time each planning cycle, with few disputes after launch.\n\n Regional leaders get reporting and recommendations without having to ask for them.\n\n Salesforce data in the regions meets agreed hygiene standards.\n\n Regional requirements are reflected in global system and process decisions.\n\n Base Salary Range £129,144 &mdash; £152,152 GBP About Us\n\n We live and breathe our company values:\n\n \n We are customer obsessed — We focus on delivering solutions to our customers that create value and make their lives better.\n\n We have a bias for intentional action — We prioritize, plan, try things, and fail fast.\n\n We don't take ourselves too seriously (but we do serious work) — We are solving an important problem which takes focus, but we also like to enjoy the journey.\n\n We trust each other and assume good intentions — We're transparent with decisions to empower team members to make well informed decisions.\n\n \n A few of the benefits we offer:\n\n \n Flexible &amp; Remote-First Culture: Work remotely with team meetup opportunities, bi-annual destination summits, and a monthly stipend for coworking spaces, phone and internet costs.\n\n Our Approach to Equity: Receive stock options upon hire and promotion. Plus, you can participate in secondary offerings and have 10 years to exercise your options (yes, you read that correctly: 10 years!).\n\n 100% Covered Health Insurance: We cover 100% of your health, vision and dental insurance premiums for you and your dependents. Nothing comes out of your paycheck.\n\n ∞ Flexible Time Off: Take the time you need – to do our best work, we need to recharge and reset.\n\n 18 Weeks Paid Parental Leave: We offer 18 weeks for birthing parents and 12 weeks for non-birthing parents, with the option to use it all at once or throughout your child's first year.\n\n \n If your experience is close but doesn't fulfill all requirements, please a"
+ },
+ "expected": {
+  "core_function": [
+   "Revenue Operations",
+   "GTM Planning"
+  ],
+  "seniority": [
+   "Lead / Principal",
+   "Senior Manager"
+  ],
+  "people_mgmt_required": [
+   "No"
+  ],
+  "work_model": [
+   "Fully Remote"
+  ],
+  "office_days": [
+   null,
+   0
+  ],
+  "salary": {
+   "min": 129144,
+   "max": 152152,
+   "currency": "GBP",
+   "basis": "base"
+  },
+  "decision": "Apply",
+  "skip_reasons": [],
+  "fit_band": [
+   75,
+   95
+  ]
+ },
+ "notes": "Explicitly an IC role. Remote-first.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded."
+}

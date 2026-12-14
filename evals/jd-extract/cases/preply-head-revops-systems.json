@@ -1,0 +1,45 @@
+{
+ "id": "preply-head-revops-systems",
+ "split": "dev",
+ "input": {
+  "company": "Preply",
+  "title": "Head of Revenue Operations & Systems",
+  "location": "London",
+  "url": "https://jobs.ashbyhq.com/preply/a1b4a9de-1d22-4987-8a38-445ee457e53e",
+  "salary": "",
+  "jd": "WE POWER PEOPLE’S PROGRESS.\n\nAt Preply, we create life-changing learning experiences. We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing.\n\n\nWe’ve reached unicorn status with a $150M Series D, accelerating our vision to transform education. Today 150,000+ tutors teach 90+ languages to learners in 180 countries - and we’re only getting started.\n\n\nOur philosophy internally mirrors how we think about our product: human-led and AI-enabled. Our people bring the creativity and judgement to decide which challenges to tackle and what to build, while our AI-native practices help us move faster.\n\n\nJoining Preply means building a platform that connects millions of learners and tutors around the world, so more people can turn learning into progress.\n\n\nMEET THE TEAM!\n\nThis new team will design, scale, and future-proof the systems and automation that power Preply’s revenue engine. You’ll blend hands-on system expertise with strategic ownership - building scalable, integrated processes while leading a small, high-performing team to drive efficiency, data accuracy, and innovation across our GTM stack.\n\nThis is a hybrid role: part architect and builder, part strategic manager who aligns tools, data, and teams to accelerate growth, transforming RevOps from reactive operations to proactive scalability. The exciting part - lead a fast-moving, ambitious team that values precision, autonomy, and continuous improvement, plus the opportunity to build and shape the next-generation GTM infrastructure that powers global growth.\n\n\n\n\nWHAT YOU’LL BE DOING:\n\n1. Systems Ownership & Architecture\n\n - Own the design, optimization, and health of Preply’s GTM system landscape  Salesforce, HubSpot, Clay, Vitally, Intercom, and connected tools.\n\n - Partner with cross-functional teams (Marketing Ops, Pre Sales, Sales, CS, Finance, Product) to ensure integrations are seamless and scalable.\n\n - Lead the evolution of system architecture — mapping processes, maintaining clean data structures, and reducing technical debt.\n\n - Drive adoption of new GTM tools through documentation, enablement, and user-friendly workflows.\n\n2. Automation & Process Optimization\n\n - Identify opportunities for automation across lead scoring, routing, deal management, and renewal workflows using Salesforce, Zapier, or Cargo.\n\n - Implement AI-assisted and no-code automation to streamline pipeline operations and reduce manual effort.\n\n - Build standardized playbooks and process documentation to ensure repeatable, reliable execution across teams.\n\n - Partner with Enablement to roll out new tools and processes with clear training and adoption metrics.\n\n3. Data Integrity & Insights Infrastructure\n\n - Own data accuracy and governance across CRM and connected systems.\n\n - Build and maintain self-serve dashboards (Salesforce, Looker) to visualize funnel metrics, forecasting, churn, and pipeline velocity.\n\n - Deliver strategic data insights to senior leadership to inform GTM decisions.\n\n - Partner with StratOps to ensure data models support forecasting, compensation, and territory planning.\n\n4. Tooling Strategy & Vendor Management\n\n - Manage the GTM tooling roadmap, budget, and vendor relationships.\n\n - Evaluate new technologies and AI integrations that enhance productivity, personalization, and insight generation.\n\n - Ensure ROI and strategic alignment of all tools — balancing innovation with practicality.\n\n5. Team Leadership & Cross-Functional Collaboration\n\n - Lead and mentor a small team of system specialists or analysts, fostering curiosity, precision, and continuous improvement.\n\n - Collaborate with Sales, Marketing, and CS stakeholders to translate business requirements into scalable system solutions.\n\n - Champion “system thinking” across GTM — ensuring clarity, consistency, and documentation in how we operate.\n   \n\n\nWHAT YOU NEED TO SUCCEED:\n\n - 8+ years of experience in Revenue Operations, GTM Systems, or Sales/Marketing Ops in a fast-scaling B2B SaaS environment.\n\n - Deep technical expertise in Salesforce (architecture, admin, and automation).\n\n - Strong understanding of GTM processes and data flows (lead-to-opportunity, opportunity-to-renewal).\n\n - Experience with BI and reporting tools (Looker, Tableau, Google Data Studio).\n\n - Proven ability to translate business,user and customer needs into technical solutions.\n\n - Familiarity with no-code automation tools (Zapier, Workato, n8n) and API integrations.\n\n - Experience leading teams and leading cross-functional initiatives.\n\n - Excellent communication and stakeholder alignment skills — comfortable bridging technical and commercial conversations.\n\n - Strong analytical mindset and attention to detail, balanced with pragmatism and speed.\n\n\n\n\nWHY YOU’LL LOVE IT AT PREPLY:\n\n - An open, collaborative, dynamic and diverse culture;\n\n - A generous monthly allowance for lessons on Preply.com http://preply.com, Learning & Development budget and time off for your self-development;\n\n - A competitive financial package with equity, leave allowance and health insurance;\n\n - Access to free mental health support platforms;\n\n - Access to Gympass-partnered wellness and gym centers to promote and support well-being and physical health; \n\n - The opportunity to unlock the potential of learners and tutors through language learning and teaching in 175 countries (and counting!).\n\n\nOUR PRINCIPLES\n\n - Care to change the world - We are passionate about our work and care deeply about its impact to be life changing.\n\n - We do it for learners - For both Preply and tutors, learners are why we do what we do. Every day we focus on empowering tutors to deliver an exceptional learning experience.\n\n - Keep perfecting - To create an outstanding customer experience, we focus on simplicity, smoothness, and enjoyment, continually perfecting it as every detail matters.\n\n - Now is the time - In a fast-paced world, it matters how quickly we act. Now is the time to make great things happen.\n\n - Disciplined execution - What makes us disciplined is the excellence in our execution. We set clear goals, focus on what matters, and utilize our resources efficiently.\n\n - Dive deep - We leverage business acumen and curiosity to investigate disparities between numbers and stories, unlocking meaningful insights to guide our decisions.\n\n - Growth mindset - We proactively seek growth opportunities and believe today's best performance becomes tomorrow's starting point. We humbly embrace feedback and learn from setbacks.\n\n - Raise the bar - We raise our performance standards continuously, alongside each new hire and promotion. We build diverse and high-performing teams that can make a real difference.\n\n - Challenge, disagree and commit - We value open and candid communication, even when we don’t fully agree. We speak our minds, challenge when necessary, and fully commit to decisions once made.\n\n - One Preply - We prioritize collaboration, inclusion, and the success of our team over personal ambitions. Together, we support and celebrate each other's progress.\n\n\nDIVERSITY, EQUITY, AND INCLUSION\n\nPreply.com http://Preply.com is committed to creating an inclusive environment where people of diverse backgrounds can thrive. We believe that the presence of different opinions and viewpoints is a key ingredient for our success as a multicultural Ed-Tech company. That means that Preply will consider all applications for employment without regard to race, color, religion, gender identity or expression, sexual orientation, national origin, disability, age or veteran status."
+ },
+ "expected": {
+  "core_function": [
+   "Revenue Operations",
+   "GTM Engineering"
+  ],
+  "seniority": [
+   "Lead / Principal",
+   "Director"
+  ],
+  "people_mgmt_required": [
+   "Yes"
+  ],
+  "work_model": [
+   "Not Stated"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": null,
+   "max": null,
+   "currency": null,
+   "basis": null
+  },
+  "decision": "Apply",
+  "skip_reasons": [],
+  "fit_band": [
+   55,
+   85
+  ]
+ },
+ "notes": "'hybrid role' describes the job, not the work model. '$150M Series D' is funding, not pay. Leads a small team, which the criteria allow.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded."
+}

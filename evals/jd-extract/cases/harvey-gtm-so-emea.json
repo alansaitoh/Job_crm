@@ -1,0 +1,48 @@
+{
+ "id": "harvey-gtm-so-emea",
+ "split": "dev",
+ "input": {
+  "company": "Harvey",
+  "title": "GTM Strategy & Operations, EMEA",
+  "location": "London",
+  "url": "https://jobs.ashbyhq.com/harvey/0eeba998-e84a-4f37-a8f5-2ddd7399bd50",
+  "salary": "",
+  "jd": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\n\n\n\nROLE OVERVIEW\n\nWe’re hiring for the GTM Strategy & Operations team within Revenue Operations. This team serves as a core strategic and operational business partner to the GTM organizations, playing a critical role in driving GTM growth. In this role, you’ll act as a strategic force multiplier and a trusted advisor to GTM leadership.\n\n\n\n\n\n\n\nWHAT YOU'LL DO\n\n - Partner with UKI Enterprise sales leadership to shape GTM strategy, refine existing processes, and optimise execution across the organisation\n\n - Run the Rhythm of the Business, building the operating cadences that enable structured growth, including business reviews, forecast calls, pipeline reviews, and annual planning\n\n - Own high-priority regional GTM initiatives end to end, from framing the problem and building the case through to delivery and measurable impact\n\n - Apply AI to turn pipeline and performance data into clear insights that sharpen decisions, surface bottlenecks, and speed up sales execution\n\n\n\nWHAT YOU HAVE\n\n - 6+ years of experience in Revenue Operations, GTM Strategy & Operations, Consulting, or Professional Services. Ideal candidates will have a combination of operational experience in GTM Strategy & Operations experience in a high-tech growth environment, and experience in investment banking, private equity, venture capital, strategy / management consulting, or other highly analytical roles\n\n - Demonstrated ability to be an effective business partner – you know how to build trusted relationships, navigate different working styles, and influence without direct authority\n\n - Experience operating autonomously as a senior IC, owning projects end to end without people management\n\n - Strong cross-functional collaboration skills; you’re energized by working across teams and can bring people together around shared goals\n\n\n\n\nDEPENDING ON YOUR LOCATION, AN APPLICANT PRIVACY NOTICE MAY APPLY TO YOU. YOU CAN FIND ALL OF OUR APPLICANT PRIVACY NOTICES HERE https://harveyai.notion.site/Harvey-Candidate-Privacy-Notices-319ac3fcdd7a803bb807d5094f249922?pvs=74.\n\n\n\n#LI-KK2\n\n\n\nWe are an AI company and we use AI to improve all of our processes, including in the recruitment process. While we do use AI to help improve efficiency in our recruitment process, we do not rely on AI to make any automated decisions and ensure that a human reviews AI output.\n\nHarvey is an equal opportunity employer and does not discriminate on the basis of race, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition, or any other basis protected by law.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made by emailing accommodations@harvey.ai"
+ },
+ "expected": {
+  "core_function": [
+   "Sales Strategy",
+   "Revenue Operations",
+   "GTM Planning"
+  ],
+  "seniority": [
+   "Senior Manager",
+   "Manager",
+   "Lead / Principal",
+   "Unclear"
+  ],
+  "people_mgmt_required": [
+   "No"
+  ],
+  "work_model": [
+   "Not Stated"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": null,
+   "max": null,
+   "currency": null,
+   "basis": null
+  },
+  "decision": "Apply",
+  "skip_reasons": [],
+  "fit_band": [
+   75,
+   95
+  ]
+ },
+ "notes": "Explicitly senior IC without people management.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded."
+}

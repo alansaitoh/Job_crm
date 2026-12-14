@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Posting_Work_Model__c</fullName>
+    <description>Work model and office days from the linked job posting.</description>
+    <externalId>false</externalId>
+    <formula>TEXT(Job_Posting__r.Work_Model__c) &amp; IF(ISBLANK(Job_Posting__r.Office_Days__c), "", " (" &amp; TEXT(Job_Posting__r.Office_Days__c) &amp; " days in office)")</formula>
+    <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
+    <label>Posting Work Model</label>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+</CustomField>

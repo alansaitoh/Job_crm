@@ -1,0 +1,170 @@
+{
+  "chainguard": {
+    "company_score": 76,
+    "company_reason": "Apr 2025 Series D $356M at $3.5B; Oct 2025 $280M growth round at the SAME $3.5B, no markup since. Sacra estimates ~$100M ARR Jun 2026 vs $75M end-2025 (~103% 2025 growth), 150+ customers. No 2026 round found.",
+    "ai_score": 33,
+    "ai_reason": "Core product is hardened container images/secure OSS, not AI. Shipped Chainguard Actions (open beta Jun 2026) with AI-augmented hardening, an agent migration skill, and Cursor/Kiro IDE integrations. AI is adjacent positioning.",
+    "name": "Chainguard"
+  },
+  "spotify": {
+    "company_score": 80,
+    "company_reason": "Q3 2026 (Oct 22): revenue EUR 4.97B +16%, 306M Premium subs +8.9%, op income EUR 672M, on track for ~$3.3B FY op profit. But stock fell from mid-$700s to ~$490-545, down ~23% YoY; forward multiple roughly halved; MAU guides missed.",
+    "ai_score": 48,
+    "ai_reason": "Shipped AI DJ, AI/Prompted Playlist beta (2026) and ML-driven discovery that is central to the experience; ~EUR 200M extra 2026 opex for AI. Still a music-streaming subscription product with AI as a feature layer.",
+    "name": "Spotify"
+  },
+  "factory": {
+    "company_score": 85,
+    "company_reason": "Raised $200M at $5B on 15 Sep 2026, 3.3x the $1.5B April 2026 Series C; ~$420M total. Sacra estimates ~$60M ARR Mar 2026 from ~$5M end-2025. NVIDIA, Adobe, EY, RBC, Blackstone, T-Mobile. Faces Cursor (~$500M ARR), Cognition, Claude Code.",
+    "ai_score": 97,
+    "ai_reason": "The product IS autonomous coding agents (Droids) spanning review, QA, security and incidents, model-neutral, with air-gapped enterprise deployments; EY standardized globally, RBC company-wide. Nothing non-AI in the business.",
+    "name": "Factory"
+  },
+  "temporal": {
+    "company_score": 90,
+    "company_reason": "$550M Series E at $12.55B on 14 Sep 2026 (from ~$1.72B Mar 2025). Revenue run-rate up over 200% YoY, NDR over 200%, 4,300+ paying customers +139%, 1.9T billable actions in August +350%, headcount doubled to 570. OpenAI, Snap, NVIDIA.",
+    "ai_score": 58,
+    "ai_reason": "Durable-execution infrastructure, not an AI product, but shipped agent-oriented primitives (Temporal for Durable Agents, Replay 2026 releases) and OpenAI built its durable orchestration on it. AI-adjacent plumbing, demand driven by agents.",
+    "name": "Temporal"
+  },
+  "multiverse": {
+    "company_score": 56,
+    "company_reason": "May 2026: $70M at $2.1B, barely above the $1.7B set in 2022 and its first raise in four years. FY to Mar 2025: turnover ~GBP 80M +33% but pre-tax loss GBP 63.3M, cash GBP 81.8M, 55 loss-of-office payments, headcount fell. Ofsted/audit scrutiny; below-sector completion rates.",
+    "ai_score": 58,
+    "ai_reason": "Repositioned as AI upskilling and has shipped: Atlas AI coach (Dec 2025, halved coach routine workload) and Mastry (Oct 2026) with an AI voice-agent diagnostic and Mae guide inside Claude/Copilot, though Mastry is still waitlist/dev-partner only.",
+    "name": "Multiverse"
+  },
+  "auto1group": {
+    "company_score": 62,
+    "company_reason": "Q3 2026 (4 Nov): revenue EUR 2.35B +10.4%, record adj EBITDA EUR 75.6M +45.7%, units +11.1%; FY26 guide EUR 250-275M adj EBITDA reiterated. But revenue missed consensus, growth decelerated from +30% (FY25) to ~10%, and shares ~EUR 17.8 vs EUR 31.4 52-week high (mkt cap ~EUR 3.9B).",
+    "ai_score": 28,
+    "ai_reason": "Operational ML only: AI-powered damage detection scaled to five production centres in 2026, plus pricing/valuation algorithms. A used-car marketplace with no AI product sold to customers.",
+    "name": "AUTO1 Group"
+  },
+  "dropbox": {
+    "company_score": 42,
+    "company_reason": "Q3 2026 (5 Nov): revenue $637.3M +0.5%, ARR $2.555B +0.8%, 18.2M paying users; margins strong (42.2% non-GAAP). Cut ~9% of staff Oct 2026 with CTO exit; preliminary FY2027 outlook is roughly flat revenue. Value/buyback story, not growth.",
+    "ai_score": 42,
+    "ai_reason": "Dash AI search is shipped and being folded into the core product, plus DBX Agent Cloud and a $350M Tigris Data acquisition for AI object storage. No disclosed Dash revenue; AI has not yet moved the top line off flat.",
+    "name": "Dropbox"
+  },
+  "legora": {
+    "company_score": 90,
+    "company_reason": "$550M Series E at $8.8B post-money on 21 Oct 2026, up from $5.6B in Mar 2026. ARR over $200M ($1M to $100M in under 18 months, next $100M in under six). 2,400+ firms/legal teams, 140k+ professionals, over half the AmLaw 50; team 40 to 400. Trails Harvey.",
+    "ai_score": 96,
+    "ai_reason": "The product is AI agents that draft, review and automate legal work, built largely on Claude, in production at 2,400+ law firms and in-house teams across 80+ markets. No meaningful non-AI revenue.",
+    "name": "Legora"
+  },
+  "sigmacomputing": {
+    "company_score": 78,
+    "company_reason": "$80M Series E May 2026 doubled valuation to $3B; ARR $200M in April 2026, up from ~$100M a year earlier; 2,000+ customers (JPMorgan, AMD, Duolingo); strategic investment from Databricks, ServiceNow, Workday Ventures. Strong growth but sub-scale versus BI incumbents.",
+    "ai_score": 62,
+    "ai_reason": "Sigma Agents shipped late 2025 (interactive, autonomous, external modes), reportedly its fastest-adopted product; agentic-analytics repositioning. Core product remains spreadsheet/SQL BI on warehouse compute, so AI is a strong layer, not the foundation.",
+    "name": "Sigma Computing"
+  },
+  "pleo": {
+    "company_score": 46,
+    "company_reason": "Valued $4.7B in Dec 2021; Kinnevik marked its stake to ~$1.6-1.7B (held into 2026). ARR EUR164M Q4 2025, revenue +33% (down from +37%/+56%). Three layoff rounds since 2022 incl. ~50 roles June 2026; senior leadership exits reported Aug 2026; breakeven targeted 2027.",
+    "ai_score": 40,
+    "ai_reason": "June 2026 launch of five finance agents (Policy live; AP, Treasury, Accounting in beta) plus an MCP server. Real shipped AI, but the business is card-issuing and spend management; agents are an added layer.",
+    "name": "Pleo"
+  },
+  "cresta": {
+    "company_score": 72,
+    "company_reason": "Hit $100M ARR April 2026 (Axios); Salesforce agreed to acquire it for ~$2.7B, reported early Nov 2026 - a ~27x ARR exit and strong validation, but it ends independence and brings integration/retention risk. Last independent round $125M Series D, Nov 2024.",
+    "ai_score": 93,
+    "ai_reason": "Product is the AI: real-time agent assist and autonomous voice agents for contact centres, in production at enterprise scale. Salesforce is buying it specifically to put voice agents into Service Cloud.",
+    "name": "Cresta"
+  },
+  "harvey": {
+    "company_score": 90,
+    "company_reason": "$550M raise at $15.5B valuation (announced Aug, closed autumn 2026), up from $11B in Feb 2026 and $8B late 2025; revenue reported near $350M ARR; acquired Guardrails AI. Clear category leader in legal AI, though valuation multiple is extreme.",
+    "ai_score": 97,
+    "ai_reason": "The product is LLM-based legal workflows and agents for law firms and in-house teams, deployed at major firms. Nothing peripheral about it; AI is the entire offering.",
+    "name": "Harvey"
+  },
+  "sierra": {
+    "company_score": 92,
+    "company_reason": "$950M Series E at $15B+ (4 May 2026), up from $10B Sept 2025 and $4.5B late 2024. ARR $100M early 2026, $150M Feb, passed $400M after Q3 2026 (+$150M in one quarter). Serves 40%+ of Fortune 50.",
+    "ai_score": 98,
+    "ai_reason": "The product is AI customer agents - Agent OS 2.0, Agent Data Platform, Workspaces - live at Nordstrom, Singtel, Cigna with measured resolution rates. Purely AI-native.",
+    "name": "Sierra"
+  },
+  "strava": {
+    "company_score": 67,
+    "company_reason": "Valued $2.2B May 2025; filed confidentially for IPO Jan 2026 targeting spring, but no confirmed listing as of Nov 2026, so timing has slipped. Revenue estimated approaching ~$500M growing ~50% (third-party estimate, unaudited); 150-180M users. Strong brand, modest scale.",
+    "ai_score": 35,
+    "ai_reason": "Athlete Intelligence activity summaries and AI run coaching via the Runna acquisition (Apr 2025) are shipped, but the core product is a social fitness and activity-tracking network.",
+    "name": "Strava"
+  },
+  "prosus": {
+    "company_score": 60,
+    "company_reason": "Market cap EUR75.4B (Oct 2026) with record FY2026 - operating profit up ~84%, all internet ecosystems profitable. But the shares fell ~38% over the 12 months to Oct 2026 on Tencent AI concerns. Large and prestigious, negatively trending.",
+    "ai_score": 35,
+    "ai_reason": "AI-first strategy under Bloisi with AI applied across iFood, OLX and delivery assets, plus AI investments. It remains a consumer-internet holding company; AI is operational leverage, not the product.",
+    "name": "Prosus"
+  },
+  "elevenlabs": {
+    "company_score": 93,
+    "company_reason": "$500M Series D at $11B (Feb 2026), then a ~$300M employee tender at $22B (late Sept/Oct 2026). ARR crossed $330M in 2025 and surpassed $500M by autumn 2026; investors include Sequoia, BlackRock and NVIDIA. Among Europe's most valuable startups.",
+    "ai_score": 98,
+    "ai_reason": "Proprietary speech models are the product - TTS, dubbing, Eleven v4, and conversational voice agents sold into enterprises. Entirely AI-native with shipped, revenue-generating models.",
+    "name": "ElevenLabs"
+  },
+  "snowflake": {
+    "company_score": 91,
+    "company_reason": "Q2 FY27 (Jul 2026): product revenue $1.49bn, +37%; FY27 guidance raised to $6.07bn, +36%; RPO $9.0bn, +30%; NRR 126%. Stock up ~55% YTD 2026, analyst targets raised to $270-274. Clear category leader.",
+    "ai_score": 75,
+    "ai_reason": "Shipped Cortex, Snowflake Intelligence, Cortex Code (9,100 accounts) and CoWork (5,800) by Q2 FY27; AI workloads cited as driving consumption acceleration. Core product still a cloud data warehouse, not an AI agent.",
+    "name": "Snowflake"
+  },
+  "deliveryhero": {
+    "company_score": 72,
+    "company_reason": "Q3 2026 (28 Oct): GMV EUR13.9bn +13.6%, revenue +22%, first billion-order quarter; FY26 guidance raised a third time. Uber take-private at EUR41.50/share (~EUR14.8bn) closed acceptance 5 Nov 2026 - accelerating, but far below 2021 peak and losing independence.",
+    "ai_score": 45,
+    "ai_reason": "Agentic WhatsApp assistant for vendors live across 40,000+ restaurants (Aug 2026), rolling out toward ~1.5m partners; HeroGen internal autonomous coding agent. Real shipments, but core product is a delivery marketplace.",
+    "name": "Delivery Hero"
+  },
+  "sixt": {
+    "company_score": 70,
+    "company_reason": "H1 2026 (13 Aug): revenue EUR2.12bn, +11.3% currency-adjusted; EBT EUR125.1m, +39.4%; 20th consecutive record quarter; FY26 guidance confirmed at EUR4.45-4.60bn and ~10% EBT margin; headcount +150 in H1. Profitable but capital-heavy, family-controlled mid-cap.",
+    "ai_score": 25,
+    "ai_reason": "No customer-facing AI product found. ML used internally for pricing and a knowledge platform, plus 2hire connected-vehicle data. AI is operational tooling, not product.",
+    "name": "Sixt"
+  },
+  "redcarepharmacy": {
+    "company_score": 63,
+    "company_reason": "FY26 outlook raised June 2026 on the e-prescription boom (German Rx +57%). But Q3 2026 revenue EUR847m only in line; shares fell 11% to EUR69.60; consensus growth decelerating to ~12% p.a. versus ~25% historically; adj EBITDA margin just 2.5-3.0%.",
+    "ai_score": 25,
+    "ai_reason": "No flagship AI product identified. 2026 news centres on e-prescription plumbing (TI 2.0, HSM-B, Bundesdruckerei partnership), not shipped AI features.",
+    "name": "Redcare Pharmacy"
+  },
+  "scalablecapital": {
+    "company_score": 70,
+    "company_reason": "EUR155m Series E (June 2025) at EUR1.5bn valuation, over EUR470m raised in total. Over EUR40bn client assets and 1m+ clients as of March 2026, 700+ staff, full German banking licence and its own EIX exchange. No 2026 round found; trails Trade Republic.",
+    "ai_score": 55,
+    "ai_reason": "Launched Agentic Investing (Aug 2026) - first European bank opening brokerage accounts to ChatGPT, Claude and Grok - plus a shipped generative-AI Insights feature. Genuinely AI-forward, but the product is brokerage.",
+    "name": "Scalable Capital"
+  },
+  "oyster": {
+    "company_score": 52,
+    "company_reason": "Series D $59m at $1.2bn (Sept 2024), a small step-up from $1bn in 2022; ~$300m raised; revenue described only as scaling from $100m. Founder Tony Jamous handed the CEO role to Hadi Moussa in Jan 2026. No 2026 funding or metrics found; distant third to Deel/Remote.",
+    "ai_score": 30,
+    "ai_reason": "Markets itself as AI-native, but no named shipped AI feature found. An Aug 2026 CEO interview describes AI support and an internal AI Accelerator as plans. Core product is EOR compliance and payroll.",
+    "name": "Oyster"
+  },
+  "moonpiggroup": {
+    "company_score": 58,
+    "company_reason": "FY26 (to 30 Apr 2026): revenue GBP373.0m, +6.5%; adj EBITDA GBP104.6m, +8.1% at 28% margin; FCF GBP73.5m; GBP60m buyback plus GBP65m planned. Sept 2026 update in line but Experiences revenue fell and shares dropped 6.6% to 244p; ~GBP650m market cap. Cash-generative, low growth.",
+    "ai_score": 48,
+    "ai_reason": "Shipped AI stickers (2m personalised images monthly), AI handwriting and AI message-writing; around half of cards now include an AI-enabled option. Material adoption, but personalisation add-ons on an e-commerce card business.",
+    "name": "Moonpig Group"
+  },
+  "inpost": {
+    "company_score": 60,
+    "company_reason": "Q2 2026: revenue PLN4.2bn +18%, volumes +16%, but adj EBITDA only +4.4%, net profit -30%, FCF -PLN541m, leverage 2.5x; FY26 guidance cut to a mid-single-digit EBITDA decline, Q3 Poland volumes flat. Taken private in 2026 by an Advent/FedEx consortium at EUR7.8bn.",
+    "ai_score": 38,
+    "ai_reason": "Shipped an AI shopping assistant in InPost Mobile (Bielik.ai-powered, beta March 2026, since widened) and is hiring AI engineers. Core business remains physical locker logistics.",
+    "name": "InPost"
+  }
+}

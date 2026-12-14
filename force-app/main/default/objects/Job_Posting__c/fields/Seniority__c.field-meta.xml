@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Seniority__c</fullName>
+    <description>Seniority band extracted from the JD, normalised across companies that use different title conventions.</description>
+    <externalId>false</externalId>
+    <label>Seniority</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Analyst</fullName><default>false</default><label>Analyst</label></value>
+            <value><fullName>Senior Analyst</fullName><default>false</default><label>Senior Analyst</label></value>
+            <value><fullName>Manager</fullName><default>false</default><label>Manager</label></value>
+            <value><fullName>Senior Manager</fullName><default>false</default><label>Senior Manager</label></value>
+            <value><fullName>Lead / Principal</fullName><default>false</default><label>Lead / Principal</label></value>
+            <value><fullName>Director</fullName><default>false</default><label>Director</label></value>
+            <value><fullName>Unclear</fullName><default>false</default><label>Unclear</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

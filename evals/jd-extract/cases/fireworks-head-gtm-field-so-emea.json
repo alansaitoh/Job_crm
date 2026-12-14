@@ -1,0 +1,47 @@
+{
+ "id": "fireworks-head-gtm-field-so-emea",
+ "split": "dev",
+ "input": {
+  "company": "Fireworks",
+  "title": "Head of GTM Field Strategy & Ops, EMEA",
+  "location": "London",
+  "url": "https://jobs.ashbyhq.com/fireworks/c4c13ed3-7600-441e-935a-a0da53d63c30",
+  "salary": "£125K – £175K • Offers Equity",
+  "jd": "ABOUT US:\n\nFireworks is the platform for specialized intelligence, enabling companies to build, train, and serve AI models tailored to their own data, workflows, and products. Founded by the team behind PyTorch and backed by AMD, Atreides, Benchmark Capital, Index Ventures, Lightspeed, NVIDIA, Sequoia Capital, and TCV, Fireworks powers production AI with hundreds of state-of-the-art open models across text, image, embedding, audio, and multimodal workloads. Today, Fireworks is a Series D company valued at $17.5 billion, bringing together an ambitious, collaborative team that's building the future of enterprise AI.\n\n\nTHE ROLE\n\nFireworks is building out its EMEA go-to-market from London. The Head of GTM Field Strategy & Ops, EMEA is the business partner and strategic thought partner to the Head of Sales, EMEA, and the EMEA leadership team. You turn EMEA growth targets into plans the field can run: quotas, territories, coverage, organization design, and an operating rhythm that produces decisions.\n\nYou will sit inside the Sales Strategy & Analytics team and work every day with the EMEA sales leadership. You will run the weekly forecast call and pipeline council for the region, lead EMEA planning with Sales, Field Engineering and Finance, and adapt Fireworks' global standards to local markets without fragmenting them.\n\nFireworks sells on consumption and hybrid commit + usage models, and EMEA is growing quickly from a young base. The right candidate has done this kind of work for a regional sales leader before, is comfortable making a call with limited history, and can build structure while the business is moving.\n\n\nRESPONSIBILITIES\n\n\nBUSINESS PARTNERSHIP & STRATEGY\n\n - Act as strategic thought partner to the Head of Sales, EMEA, and the leadership team on where to focus, where to invest and what to stop.\n\n - Translate EMEA growth objectives into quarterly priorities, market focus, account coverage and resource allocation.\n\n - Lead the weekly, monthly and quarterly business reviews for EMEA, with clear decisions, owners and deadlines.\n\n - Adapt global sales process and rules of engagement to EMEA, in line with global standards.\n\n\nFORECAST & PIPELINE CADENCE\n\n - Run the EMEA weekly forecast call and pipeline council: inspect deals, pressure-test commits and surface risk early.\n\n - Own forecast accuracy and pipeline coverage for the region, and explain misses.\n\n - Work with GTM Analytics and Revenue Operations to keep the data and tooling behind the cadence accurate and fast.\n\n\nPLANNING, QUOTAS & CAPACITY\n\n - Drive EMEA annual and in-year planning with Sales leadership, Field Engineering leadership and Finance.\n\n - Set and recommend quotas in alignment with sales and Field Engineering leaders, using market opportunity, seller capacity, ramp and historical performance.\n\n - Model capacity and hiring needs, including the tradeoffs between headcount, pipeline and productivity.\n\n\nTERRITORIES & COVERAGE\n\n - Design and carve territories and account assignments across EMEA, and run recarves as the region grows.\n\n - Own assignment, holdover and conflict-resolution policies with frontline managers.\n\n - Balance coverage across segments, countries and routes to market, including partners.\n\n\nORG DESIGN & INCENTIVES\n\n - Design the EMEA field organization: team structure, spans of control, role mix and pod models across sellers, Field Engineering and development.\n\n - Work with Incentive Strategy and Finance on EMEA compensation plans, including local considerations.\n\n - Partner with People, Legal and Finance on the operational steps of building a regional organization.\n\n - This role starts as an individual contributor and is expected to grow into a people manager as EMEA scales, including hiring and developing the first members of a regional team.\n\n\nCROSS-FUNCTIONAL & AI-NATIVE OPS\n\n - Partner with Product, Marketing, Partnerships and Field Engineering so EMEA priorities are heard and consistently planned for.\n\n - Use AI and agentic tooling in everyday work, and help the field use it too.\n\n\nQUALIFICATIONS\n\n - 10+ years in sales strategy and operations, field operations, consulting, or sales leadership, including experience as a business partner to a regional or segment sales leader\n\n - Hands-on experience setting quotas, designing territories and leading planning for a field organization\n\n - Experience running forecast calls and pipeline reviews, and a record of improving forecast accuracy\n\n - Experience designing or scaling sales and field organizations\n\n - Credibility with senior sales leaders and the ability to influence without formal authority\n\n - Experience mentoring or developing others, and interest in building and leading a team over time\n\n - Strong analytical and financial modeling skills, with comfort in SQL or BI tools\n\n - Understanding of EMEA markets, and experience operating across multiple countries, currencies and regulations\n\n - Based in London or able to relocate\n\n - BA/BS degree in a quantitative field preferred\n\n\nPREFERRED\n\n - Experience at an AI/ML infrastructure, developer tools, or API-first company\n\n - Experience with usage-based or hybrid commit + usage revenue models\n\n - Experience building a region or function through hypergrowth\n\n - Familiarity with overlay roles (such as solutions architects and field engineers), partner and channel motions, and manager overrides\n\n - Hands-on experience building workflows with AI or agentic tools\n\n\n\n\nWHY FIREWORKS?\n\n - Solve Hard Problems: Tackle challenges at the forefront of AI infrastructure, from low-latency inference to scalable model serving.\n\n - Build What’s Next: Work with bleeding-edge technology that impacts how businesses and developers harness AI globally.\n\n - Ownership & Impact: Join a fast-growing, passionate team where your work directly shapes the future of AI—no bureaucracy, just results.\n\n - Learn from the Best: Collaborate with world-class engineers and AI researchers who thrive on curiosity and innovation.\n\nFireworks AI is an equal-opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all innovators."
+ },
+ "expected": {
+  "core_function": [
+   "Field Operations",
+   "GTM Planning",
+   "Revenue Operations"
+  ],
+  "seniority": [
+   "Lead / Principal",
+   "Director"
+  ],
+  "people_mgmt_required": [
+   "No",
+   "Unclear"
+  ],
+  "work_model": [
+   "Not Stated"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": 125000,
+   "max": 175000,
+   "currency": "GBP",
+   "basis": "base"
+  },
+  "decision": "Apply",
+  "skip_reasons": [],
+  "fit_band": [
+   80,
+   98
+  ]
+ },
+ "notes": "'hybrid commit + usage' is a revenue model, not a work model. Starts as IC.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded."
+}

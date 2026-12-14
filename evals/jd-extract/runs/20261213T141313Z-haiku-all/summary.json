@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "run_id": "20261213T141313Z-haiku-all",
+  "model": "haiku",
+  "skill_version": "1.3.0",
+  "prompt_hash": "4215f1a2b3",
+  "split": "all",
+  "started": "2026-12-13T14:13:13Z",
+  "finished": "2026-12-13T14:15:11Z"
+ },
+ "summary": {
+  "n_cases": 3,
+  "trials": 1,
+  "n_trials": 3,
+  "case_pass_rate": 100.0,
+  "pass_all_k": 100.0,
+  "graders": {
+   "guard": 100.0,
+   "salary": 100.0,
+   "decision": 100.0,
+   "skip_reason": 100.0,
+   "fit_band": 66.7,
+   "judge": null,
+   "core_function": 100.0,
+   "seniority": 66.7,
+   "people_mgmt_required": 100.0,
+   "work_model": 100.0,
+   "office_days": 100.0
+  },
+  "graded_n": {
+   "decision": 3,
+   "skip_reason": 1,
+   "judge": 0
+  },
+  "retry_rate": 0.0,
+  "cost_usd_total": 0.2273,
+  "cost_usd_judge": 0,
+  "latency_p50_s": 95.5,
+  "latency_p95_s": 118.5
+ },
+ "rows": [
+  {
+   "case": "chainguard-staff-revops-emea",
+   "trial": 1,
+   "grades": {
+    "guard": true,
+    "core_function": true,
+    "seniority": true,
+    "people_mgmt_required": true,
+    "work_model": true,
+    "office_days": true,
+    "salary": true,
+    "decision": true,
+    "skip_reason": null,
+    "fit_band": false
+   },
+   "pass": true,
+   "cost": 0.09996,
+   "latency": 95.51,
+   "attempts": 1
+  },
+  {
+   "case": "multiverse-gtm-engineer",
+   "trial": 1,
+   "grades": {
+    "guard": true,
+    "core_function": true,
+    "seniority": false,
+    "people_mgmt_required": true,
+    "work_model": true,
+    "office_days": true,
+    "salary": true,
+    "decision": true,
+    "skip_reason": null,
+    "fit_band": true
+   },
+   "pass": true,
+   "cost": 0.08271,
+   "latency": 118.48,
+   "attempts": 1
+  },
+  {
+   "case": "vercel-senior-deal-desk-analyst",
+   "trial": 1,
+   "grades": {
+    "guard": true,
+    "core_function": true,
+    "seniority": true,
+    "people_mgmt_required": true,
+    "work_model": true,
+    "office_days": true,
+    "salary": true,
+    "decision": true,
+    "skip_reason": true,
+    "fit_band": true
+   },
+   "pass": true,
+   "cost": 0.04461,
+   "latency": 51.72,
+   "attempts": 1
+  }
+ ]
+}

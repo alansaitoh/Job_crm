@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Source_Channel__c</fullName>
+    <description>How the application was made. Referrals convert far better, so this is worth measuring.</description>
+    <externalId>false</externalId>
+    <label>Source Channel</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+                <value>
+                    <fullName>Direct</fullName>
+                    <default>false</default>
+                    <label>Direct</label>
+                </value>
+                <value>
+                    <fullName>Referral</fullName>
+                    <default>false</default>
+                    <label>Referral</label>
+                </value>
+                <value>
+                    <fullName>Recruiter Inbound</fullName>
+                    <default>false</default>
+                    <label>Recruiter Inbound</label>
+                </value>
+                <value>
+                    <fullName>Agency</fullName>
+                    <default>false</default>
+                    <label>Agency</label>
+                </value>
+                <value>
+                    <fullName>Job Scout</fullName>
+                    <default>false</default>
+                    <label>Job Scout</label>
+                </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

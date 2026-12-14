@@ -1,0 +1,56 @@
+{
+ "id": "enpal-junior-sales-ops",
+ "split": "dev",
+ "input": {
+  "company": "Enpal",
+  "title": "Junior Sales Operations Manager (w/m/d)",
+  "location": "Berlin",
+  "url": "https://jobs.ashbyhq.com/enpal/764926a9-5f71-4e37-a5b7-fcfc09041aba",
+  "salary": "",
+  "jd": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-gestützte Plattform Enpal.One http://Enpal.One+, die tausende Systeme intelligent vernetzt und Strombezug sowie -einspeisung effizient am Energiemarkt optimiert.\n\nBist Du bereit für Lösungen, die mehr als nur ein Versprechen sind und täglich echte Lebensqualität in tausende Haushalte bringen? Was du bei Enpal gestaltest, liefert morgen sauberen Strom und verändert nachhaltig, wie wir Energie nutzen.\n\n\n\n\n\nDEINE AUFGABEN\n\nAls Junior Sales Operations Manager (w/m/d) bist du eine zentrale Schnittstelle. Du stellst sicher, dass unsere Prozesse nach Vertragsabschluss effizient und strukturiert ablaufen und sorgst für ein optimales Kundenerlebnis.\n\n - Vorbereitung und Koordination von Terminen für unsere VertriebsmitarbeiterInnen \n\n - Erstellung und Aufbereitung von Dokumenten sowie operativen Planungen\n\n - Eigenständige Bearbeitung und Nachverfolgung von Tickets\n\n - Verantwortung für die Kommunikation auf hohen Niveau\n\n - Organisation und Buchung relevanter Termine\n\n - Übernahme klassischer Backoffice-Tätigkeiten sowie E-Mail-Kommunikation entlang des Prozesses\n\n\nDEIN PROFIL\n\n - Erste Berufserfahrung (ca. 1–2 Jahre), idealerweise im Bereich Operations, Sales Support oder Innendienst\n\n - Ausgeprägte Kommunikationsfähigkeit sowie sicheres Auftreten in Wort und Schrift\n\n - Strukturierte, eigenständige und lösungsorientierte Arbeitsweise\n\n - Sicherer Umgang mit CRM-Tools und digitalen Systemen\n\n - Ausgeprägte Organisationsfähigkeit sowie Freude an der Zusammenarbeit mit unterschiedlichen Stakeholdern\n\n - Fließende Deutschkenntnisse\n\n\nDARAUF KANNST DU DICH FREUEN\n\n - Arbeite in Deutschlands erstem grünen Unicorn und gestalte aktiv die solare Energiewende mit.\n\n - Die Sonne scheint auf der ganzen Welt - Bei Enpal arbeitest du mit einem hochmotivierten, diversen Team aus über 65 Nationalitäten.\n\n - Du hast einen echten Impact und gestaltest aktiv die Entwicklung eines zukunftsorientierten und wachsenden Unternehmens mit.\n\n - Energiewende geht nur gemeinsam - Bei Enpal erwartet dich ein legendärer Teamspirit und unvergessliche Team- und Companyevents.\n\n - Bleib auf dem Laufenden & gestalte mit - Transparente All-Hands, kurze Entscheidungswege und eine offene Feedback-Kultur, denn ohne Fehler gibt es keinen Fortschritt.\n\n - Mache dein Zuhause smart – Nachhaltigkeit fängt in den eigenen vier Wänden an. Als Teil des Teams profitierst du von dauerhaften 25% Rabatt auf das gesamte Bosch Smart Home Sortiment – für ein noch effizienteres und vernetzteres Zuhause.\n\n \n\nWir bei Enpal sind stolz auf die Vielfältigkeit unseres Teams. Weder bei der Einstellung noch während des Beschäftigungsverhältnisses werden Entscheidungen auf Basis von Hautfarbe, Religion oder religiösen Glaubens, ethnischer oder nationaler Herkunft, Nationalität, Geschlechteridentität, sexuelle Orientierung, Behinderung oder Alter getroffen. Enpal steht für einen sicheren Arbeitsplatz und geht gegen Diskriminierung und Belästigung jeglicher Art vor."
+ },
+ "expected": {
+  "core_function": [
+   "Revenue Operations",
+   "Other"
+  ],
+  "seniority": [
+   "Analyst"
+  ],
+  "people_mgmt_required": [
+   "No",
+   "Unclear"
+  ],
+  "work_model": [
+   "Not Stated"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": null,
+   "max": null,
+   "currency": null,
+   "basis": null
+  },
+  "decision": "Skip",
+  "skip_reasons": [
+   "JUNIOR"
+  ],
+  "fit_band": [
+   0,
+   60
+  ]
+ },
+ "notes": "German-language JD. Junior back-office role.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded.",
+ "label_changes": [
+  {
+   "date": "2026-12-12",
+   "change": [
+    "band"
+   ],
+   "why": "Eval run 1: JD is silent on management, and the skill says silent = Unclear, so Unclear is accepted. Skip cases: fit band set to the criteria's own rule (60 or lower)."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "cognition-gtm-ops-europe",
+ "split": "dev",
+ "input": {
+  "company": "Cognition",
+  "title": "GTM Operations - Europe",
+  "location": "London",
+  "url": "https://jobs.ashbyhq.com/cognition/05ded615-e35d-4e2f-bdda-f6defbdac3b7",
+  "salary": "",
+  "jd": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS.\n\nWe're the makers of Devin, the first AI software engineer. \n\nOur team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro.\n\nBuilding Devin is just the first step—our hardest challenges still lie ahead. If you’re excited to solve some of the world’s biggest problems and build AI that can reason on real-world tasks, apply to join us.\n\n\n\nAbout the Role\nIn this Strategy & GTM Operations role, you’ll help shape the region’s growth strategy and own how we plan, forecast and measure sales performance. You’ll work closely with GTM leadership to turn revenue goals into operating plans and give sales and partner leaders a clear view of where deals are progressing, where they’re stalling and what to do next.\n\n \n\n\nWhat you’ll do\n\n - Shape regional GTM strategy alongside Sales, Marketing, Partners and the advisor programme. Refine our ideal customer profile and decide where to focus pipeline generation efforts.\n\n - Build the region’s revenue planning and forecasting processes as we scale. Partner with leadership to set targets, plan headcount and run quarterly business reviews.\n\n - Own data quality across the funnel. Use pipeline and performance insights to help teams move deals forward and improve forecast accuracy.\n\n - Take ideas from proposal to pilot quickly. Test them with the field, iterate on feedback and scale what works.\n\nWhat you’ll bring\n\n - Experience as a founder or in investment banking, with a track record of using data to make clear business recommendations.\n\n - You thrive in a fast-paced environment with a high degree of autonomy. You spot what needs to happen, make decisions with incomplete information and see the work through.\n\n\nOUR COMMITMENT\n\nEqual Opportunity. Cognition is an equal opportunity employer. We do not discriminate on the basis of any protected characteristic under applicable law. We are committed to providing reasonable accommodations for candidates with disabilities throughout the hiring process - please let us know if you need any. Cognition also considers applicants with criminal histories consistent with the SF Fair Chance Ordinance and similar local laws.\n\nData Privacy and Arbitration: By submitting your application, you agree to our Global Applicant and Job Candidate Privacy Notice https://cognition.com/documents/Cognition-Global-Applicant-and-Job-Candidate-Privacy-Notice.pdf. For US applicants, by submitting your application, you agree to the Applicant Arbitration Agreement https://cognition.com/documents/Cognition-Applicant-Arbitration-Agreement.pdf."
+ },
+ "expected": {
+  "core_function": [
+   "Revenue Operations",
+   "GTM Planning",
+   "Sales Strategy",
+   "Field Operations"
+  ],
+  "seniority": [
+   "Unclear",
+   "Manager",
+   "Lead / Principal"
+  ],
+  "people_mgmt_required": [
+   "No",
+   "Unclear"
+  ],
+  "work_model": [
+   "Not Stated"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": null,
+   "max": null,
+   "currency": null,
+   "basis": null
+  },
+  "decision": "Apply",
+  "skip_reasons": [],
+  "fit_band": [
+   60,
+   90
+  ]
+ },
+ "notes": "Short JD. No level, pay or work model stated.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded."
+}

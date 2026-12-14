@@ -1,0 +1,55 @@
+{
+ "id": "wise-analytics-manager-crm",
+ "split": "dev",
+ "input": {
+  "company": "Wise PLC",
+  "title": "Analytics Manager - CRM",
+  "location": "London, gb",
+  "url": "https://jobs.smartrecruiters.com/wise/744000165780224",
+  "salary": "",
+  "jd": "Wise is a global technology company, building the best way to move and manage the world’s money.\n\n Min fees. Max ease. Full speed. \n Whether people and businesses are sending money to another country, spending abroad, or making and receiving international payments, Wise is on a mission to make their lives easier and save them money.\n As part of our team, you will be helping us create an entirely new network for the world's money.\n\n For everyone, everywhere. \n More about our mission and what we offer .\nWe are seeking a marketing analytics manager to define and execute the analytical strategy for our global CRM program, supporting both Personal and Business customer segments. As a key member of the Marketing Analytics team, you will be responsible for scaling our lifecycle marketing capabilities through rigorous data analysis and hands-on project leadership.\n This is a high-impact, cross-functional role that requires close collaboration with CRM, Product, Data Science, and Growth teams. You will own the global measurement framework for CRM, ensure the integrity of our data, and provide the strategic guidance necessary to prioritise high-value initiatives. This position also includes direct management and mentorship of two CRM analysts.\n Key Responsibilities: \n Serve as the primary analytics and business partner to the CRM function, providing strategic recommendations to drive customer acquisition, engagement and retention.\n\n Own the global measurement framework for all CRM activities, including performance tracking, outcome forecasting, and incremental impact assessment.\n\n Collaborate with CRM technology and Product teams to define data requirements and improve data quality, ensuring robust and reliable data for analysis and decision-making.\n\n Lead performance analysis and insight generation for CRM stakeholders, translating complex findings into clear narratives and present strategic updates to Marketing leadership.\n\n Contribute to the development and improvement of our segmentation, statistical models and analytical methodologies.\n\n Support the evaluation of propositions and campaigns using rigorous statistical practices.\n\n Manage and mentor two CRM analysts, fostering their professional development and building advanced CRM analytics capabilities within the team.\n\n Required Qualifications: \n 4+ years of experience in marketing analytics within CRM/lifecycle marketing, including 1+ years in a manager capacity, with a proven ability to structure and solve ambiguous business problems.\n\n Proven track record of influencing business strategy and driving measurable outcomes through data-driven insights.\n\n Comprehensive technical skillset spanning insight generation, data modeling (dbt), reporting, and statistical testing methodologies (e.g., A/B testing, incrementality).\n\n Extensive proficiency in advanced SQL for complex data manipulation in a data warehouse environment (e.g., Snowflake).\n\n Experience with a programming language such as Python or R for data analysis.\n\n Strong understanding of personalisation techniques and promotion frameworks.\n\n Preferred Qualifications: \n Professional experience in fintech, e-commerce, or a comparable high-growth technology industry.\n\n Experience collaborating directly with Data Science teams on personalisation or predictive modeling initiatives.\n\n💰Base salary of £75,000 - £115,000\n 🚀RSU's in a growing and public company\n 🏥 Private Medical Insurance + Life Insurance\n 🏋️ Discounted gym memberships and cycle to work scheme\n 🏝️ A paid 6-week sabbatical leave after four years \n 👶 26 weeks maternity leave at full pay\n 💪 An annual self-development budget\n 🐶 Pet friendly offices \n 🏃‍♀️ Lots of fun group activities like yoga, running and boardgame nights \n Find out more about our benefits in our London office. \n For everyone, everywhere. We're people building money without borders  — without judgement or prejudice, too. We believe teams are strongest when they are diverse, equitable and inclusive.\n We're proud to have a truly international team, and we celebrate our differences.\n\nInclusive teams help us live our values and make sure every Wiser feels respected, empowered to contribute towards our mission and able to progress in their careers.\n If you want to find out more about what it's like to work at Wise visit Wise.Jobs .\n Keep up to date with life at Wise by following us on LinkedIn and Instagram .\n For everyone, everywhere. We're people building money without borders  — without judgement or prejudice, too. We believe teams are strongest when they are diverse, equitable and inclusive.\n We're proud to have a truly international team, and we celebrate our differences.\n\nInclusive teams help us live our values and make sure every Wiser feels respected, empowered to contribute towards our mission and able to progress in their careers.\n If you want to find out more about what it's like to work at Wise visit  Wise.Jobs .\n Keep up to date with life at Wise by following us on  LinkedIn  and  Instagram ."
+ },
+ "expected": {
+  "core_function": [
+   "GTM Analytics",
+   "Other"
+  ],
+  "seniority": [
+   "Manager"
+  ],
+  "people_mgmt_required": [
+   "Yes"
+  ],
+  "work_model": [
+   "Not Stated"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": 75000,
+   "max": 115000,
+   "currency": "GBP",
+   "basis": "base"
+  },
+  "decision": "Skip",
+  "skip_reasons": [
+   "ROLE_MISMATCH"
+  ],
+  "fit_band": [
+   0,
+   60
+  ]
+ },
+ "notes": "Marketing CRM lifecycle analytics. Manages 2 analysts (small team, not the reason). Pay passes.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded.",
+ "label_changes": [
+  {
+   "date": "2026-12-12",
+   "change": [
+    "band"
+   ],
+   "why": "Eval run 1: JD is silent on management, and the skill says silent = Unclear, so Unclear is accepted. Skip cases: fit band set to the criteria's own rule (60 or lower)."
+  }
+ ]
+}

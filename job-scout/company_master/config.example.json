@@ -1,0 +1,5 @@
+{
+  "gmail_user": "送信元のGmailアドレス",
+  "gmail_app_password": "Gmailのアプリパスワード（16文字、スペースなし）",
+  "mail_to": "通知の受け取り先アドレス"
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Core_Function__c</fullName>
+    <description>The function the role actually sits in, normalised by the LLM from the JD body rather than taken from the title. Titles are inconsistent across companies, so this is what makes filtering by function possible.</description>
+    <externalId>false</externalId>
+    <label>Core Function</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>GTM Planning</fullName><default>false</default><label>GTM Planning</label></value>
+            <value><fullName>Revenue Operations</fullName><default>false</default><label>Revenue Operations</label></value>
+            <value><fullName>Sales Strategy</fullName><default>false</default><label>Sales Strategy</label></value>
+            <value><fullName>Field Operations</fullName><default>false</default><label>Field Operations</label></value>
+            <value><fullName>GTM Finance</fullName><default>false</default><label>GTM Finance</label></value>
+            <value><fullName>FP&amp;A</fullName><default>false</default><label>FP&amp;A</label></value>
+            <value><fullName>GTM Analytics</fullName><default>false</default><label>GTM Analytics</label></value>
+            <value><fullName>Deal Desk</fullName><default>false</default><label>Deal Desk</label></value>
+            <value><fullName>Pricing</fullName><default>false</default><label>Pricing</label></value>
+            <value><fullName>GTM Engineering</fullName><default>false</default><label>GTM Engineering</label></value>
+            <value><fullName>Business Operations</fullName><default>false</default><label>Business Operations</label></value>
+            <value><fullName>Other</fullName><default>false</default><label>Other</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

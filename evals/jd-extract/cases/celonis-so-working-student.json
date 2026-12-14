@@ -1,0 +1,59 @@
+{
+ "id": "celonis-so-working-student",
+ "split": "dev",
+ "input": {
+  "company": "Celonis",
+  "title": "Strategy & Operations Working Student",
+  "location": "Munich, Germany / Munich, Germany",
+  "url": "https://job-boards.greenhouse.io/celonis/jobs/8046316003?gh_jid=8046316003",
+  "salary": "",
+  "jd": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.\n The Team: \n\n The GTM Strategy &amp; Execution team plays a crucial role in driving the rocketship growth of Celonis. As Business Partners to the Sales leadership, we prepare &amp; drive decision making, foster execution and help steer the business. Across the team, you will find a mix of projects in strategic planning, sales operations, finance, and business analytics – requiring a mix of strategy, go-to-market design, market analysis, sales optimization, and business operational support.\n\n You will report directly to the VP EMEA APAC Revenue Strategy &amp; Operations and be based out of our multicultural and vibrant office in Munich.\n\n &nbsp;\n\n The Role:\n \n As an Intern in Strategy &amp; Operations you will play a key part in supporting EMEA leadership to drive and execute on the continued success of Celonis by supporting our business growth strategy. Sample projects range from highly strategic to operational including evaluating market opportunities, business planning, process optimization and regular review of key performance metrics. The role requires interaction with various areas of the organization and provides exposure to senior executives. You will be working closely with stakeholders from other Celonis departments like Value Engineering, Marketing, Process &amp; Tools, Analytics, Finance, etc.\n\n &nbsp;\n\n The work you’ll do: \n\n \n Support the annual EMEA planning process, including organizational design, territory carving, comp plan design and target setting\n\n Define GTM strategy- including sales territory design, analysis and presentation of Market Opportunity to drive Celonis penetration into different regional markets\n\n Leverage internal and external data to provide actionable commercial insights that can deliver revenue growth\n\n Drive strategic projects into the execution phase and partner with teams across the organization to deliver on implementation\n\n Identify key opportunities for business improvement through analytics &amp; quantitative insights&nbsp;&nbsp;\n\n Run Regional and EMEA Wide forecasting, sales performance and dem generation governance\n\n \n &nbsp;\n\n The qualifications you need: \n\n \n Currently enrolled in a Bachelor's or Master's degree program in Business, Economics, or a related field (or holding a completed Bachelor's degree)\n\n First Experience in Sales Operations, SaaS business, Consulting or Investment Banking\n\n Experience in MS Excel and PPT or G-suite tools\n\n Strong analytical mindset and communication skills\n\n Proficient in spoken and written English (Additional language is a plus, but not a must)\n\n Results-driven, detail-oriented, self-motivated with the ability to work independently\n\n Experience in Salesforce is a plus\n\n Based in Munich and able to work one-site from the Celonis Munich Office.\n\n What Celonis can offer you: \n\n \n Pioneer Innovation: Work with the global leader in Process Mining and the Process Intelligence Graph to shape the future of AI-driven business operations.\n\n Ownership from Day 1: Every full-time \"Celonaut\" is an owner, receiving Restricted Stock Units (RSUs) and merit-based refresh grants.\n\n Unrivaled Family Support: Benefit from our inclusive parental leave policy—24 weeks of fully paid leave for primary carers and 12 weeks for supporting carers, available from your first day of employment.\n\n Work-Life Integration: Enjoy Unlimited PTO (in applicable regions) and generous PTO globally, as well as a flexible hybrid work model that balances remote focus with vibrant office collaboration.\n\n Continuous Growth: Elevate your skills through our 70-20-10 learning framework, mentorship programs, and access to a dedicated learning platform.\n\n Holistic Well-being: Prioritize your health with subsidized Wellhub memberships, mental health counseling, and dedicated \"Wellness Weeks\" that prioritize work/life balance.\n\n Drive Sustainability: Participate in annual Impact Days, where you receive paid time off to volunteer for community and environmental causes with your local office, or virtually.\n\n Global Inclusion &amp; Belonging: Find community through our Inclusion Think Tank and participate in our annual Inclusion Days, ensuring every voice is heard and valued.\n\n Value-Driven Impact: Join a mission-led organization where our core values—Live for Customer Value, The Best Team Wins, We Own It, and Earth Is Our Future—drive every decision.\n\n \n About Us: \n\n Celonis is the trusted platform to industrialize Enterprise AI, empowering organizations to analyze, design, and operate AI-driven processes. The Celonis Platform is powered by the Celonis Context Model, which combines process data, business knowledge, and intelligence to create a living digital twin of the enterprise that AI can understand — turning AI’s operational blind spots into operational clarity. Industry-leading companies around the world trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. Celonis is headquartered in Munich, Germany, and New York City, USA, with more than 20 offices worldwide.\n\n Get familiar with the Celonis Process Intelligence Platform by watching this video .\n\n Celonis Inclusion Statement: \n\n At Celonis, we believe our people make us who we are and that “The Best Team Wins”. We know that the best teams are made up of people who bring different perspectives to the table. And when everyone feels included, able to speak up and knows their voice is heard - that's when creativity and innovation happen. \n \n\n Your Privacy: \n\n Any information you submit to Celonis as part of your application will be processed in accordance with Celonis’ Accessibility and Candidate Notices \n\n By submitting this application, you confirm that you agree to the storing and processing of your personal data by Celonis as described in our Privacy Notice for the Application and Hiring Process .\n\n Use of Artificial Intelligence Tools \n\nWe rely on an artificial intelligence tool to match the information from your resume to the relevant Celonis job descriptions. This processing is limited to the information provided in your resume or in your candidate profile. The tool produces a match score per candidate for a role, suggests preliminary ranking, and provides recommendations.\n\nThe tool is only used for support in parts of the job application process, including to facilitate the identification of the relevant Celonis Jobs for candidates and recruiters. All final decisions are made by hiring managers and the Celonis talent acquisition team. Hiring managers and HR specialists use this tool responsibly, are aware of the risk of potential bias, and are equipped to mitigate it.\n\n Please be aware of common job offer scams, impersonators and frauds. Learn more here ."
+ },
+ "expected": {
+  "core_function": [
+   "Other",
+   "Business Operations",
+   "Sales Strategy"
+  ],
+  "seniority": [
+   "Analyst"
+  ],
+  "people_mgmt_required": [
+   "No",
+   "Unclear"
+  ],
+  "work_model": [
+   "Onsite",
+   "Hybrid"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": null,
+   "max": null,
+   "currency": null,
+   "basis": null
+  },
+  "decision": "Skip",
+  "skip_reasons": [
+   "JUNIOR"
+  ],
+  "fit_band": [
+   0,
+   60
+  ]
+ },
+ "notes": "Working student.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded.",
+ "label_changes": [
+  {
+   "date": "2026-12-12",
+   "change": [
+    "mgmt",
+    "band"
+   ],
+   "why": "Eval run 1: JD is silent on management, and the skill says silent = Unclear, so Unclear is accepted. Skip cases: fit band set to the criteria's own rule (60 or lower)."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "adyen-gtm-systems-manager",
+ "split": "dev",
+ "input": {
+  "company": "Adyen",
+  "title": "GTM Systems Manager",
+  "location": "Amsterdam / Amsterdam",
+  "url": "https://job-boards.greenhouse.io/adyen/jobs/8281120",
+  "salary": "",
+  "jd": "This is Adyen\n\n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&nbsp;\n\n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.\n\n About the Role\n\n We are looking for a GTM Systems Manager to join our Revenue Operations team. In this role, you will own a portfolio of commercial technologies and be responsible for their strategy, roadmap, performance, and continuous improvement.\n\n You will work closely with commercial teams to understand their needs, identify opportunities, prioritize investments, and ensure the tools you own deliver measurable value.\n\n A key part of the role is also preparing our commercial technology stack for AI and automation. You will use agentic software tools and AI coding assistants to build custom workflows, integrations, and solutions that improve how our GTM teams operate.\n\n What are your responsibilities?\n\n \n Own the roadmap: Define and maintain the roadmap for the tools in your portfolio, balancing business priorities, user needs, technical opportunities, and platform capabilities.\n\n Optimize the tech stack: Improve how existing tools are configured and used, drive adoption of new capabilities, and identify opportunities to consolidate or replace technology.\n\n Build AI &amp; automation solutions: Use agentic development tools and AI coding assistants to build workflows, integrations, scripts, and applications that solve GTM challenges.\n\n Evaluate &amp; implement tools: Assess new platforms, lead implementations, and ensure new technology fits our broader commercial architecture and automation strategy.\n\n Manage integrations &amp; data: Work with Salesforce, engineering, and data teams to maintain reliable integrations, APIs, webhooks, and data flows.\n\n Drive stakeholder alignment: Partner with commercial leaders and end users to understand problems, prioritize initiatives, communicate trade-offs, and drive adoption.\n\n Own tool health &amp; governance: Monitor performance, support complex issues, manage vendors and renewals, and ensure compliance with security, privacy, and data standards.\n\n \n Who are you?\n\n \n 5 to 7 years of experience in Revenue Operations, Marketing Operations, Sales Operations, Business Systems, or a similar GTM technology role.\n\n Experience owning business-critical technology, including defining roadmaps, prioritizing initiatives, and managing stakeholders.\n\n Experience with GTM tools such as Marketo, HubSpot, Outreach, Salesloft, ZoomInfo, Clay, Gong, Aircall, DocuSign, LinkedIn Sales Navigator, or similar platforms.\n\n Experience using AI coding assistants, agentic development tools, or automation platforms to build technical solutions.\n\n Strong understanding of APIs, webhooks, JSON, data models, and system integrations.\n\n Strong product and prioritization mindset, with the ability to identify underlying business problems rather than simply respond to individual requests.\n\n Strong communication and stakeholder management skills, with a high degree of autonomy and ownership.\n\n \n Our Diversity, Equity and Inclusion commitments&nbsp;\n\n Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen.&nbsp;\n\n Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application!\n\n What’s next?\n\n Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. Learn more about our hiring process here . Don’t be afraid to let us know if you need more flexibility.\n\n This role is based out of our Amsterdam office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles.\n\n &nbsp;"
+ },
+ "expected": {
+  "core_function": [
+   "GTM Engineering",
+   "Revenue Operations"
+  ],
+  "seniority": [
+   "Manager"
+  ],
+  "people_mgmt_required": [
+   "No",
+   "Unclear"
+  ],
+  "work_model": [
+   "Onsite",
+   "Hybrid"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": null,
+   "max": null,
+   "currency": null,
+   "basis": null
+  },
+  "decision": "Apply",
+  "skip_reasons": [],
+  "fit_band": [
+   55,
+   85
+  ]
+ },
+ "notes": "Office-first, no remote-only roles, no day count.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded."
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Referral_Contact__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Who referred Alan in.</description>
+    <externalId>false</externalId>
+    <label>Referral Contact</label>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>Referred Applications</relationshipLabel>
+    <relationshipName>Referred_Applications</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

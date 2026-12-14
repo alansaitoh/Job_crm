@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Profile_Updated__c</fullName>
+    <description>When the company research was last refreshed. Funding and headcount move, so a stale date is a reason to re-check before relying on the score.</description>
+    <externalId>false</externalId>
+    <label>Profile Updated</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

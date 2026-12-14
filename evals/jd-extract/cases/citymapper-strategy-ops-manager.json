@@ -1,0 +1,57 @@
+{
+ "id": "citymapper-strategy-ops-manager",
+ "split": "dev",
+ "input": {
+  "company": "Via",
+  "title": "Strategy & Operations Manager, Citymapper",
+  "location": "London / London",
+  "url": "https://job-boards.greenhouse.io/via/jobs/8811324002",
+  "salary": "",
+  "jd": "At Citymapper (a Via company), we’re on a mission to help make complex cities more accessible to everyday users. Our application transports millions of people in hundreds of cities around the world by giving them access to the most current and sophisticated transport options available. We make getting around your favourite city easy, so that you can enjoy the ride.\n\n As Strategy &amp; Operations Manager at Citymapper, you’ll lead the team of analysts who deliver the high-quality transport data behind our product. Every route, departure time, and disruption alert in the app depends on their work and shapes the Citymapper experience for millions of users every day.\n\n This is a hands-on, leadership-first role: you’ll coach and develop your team, remove blockers, and create the conditions for them to do their best work. Working closely with Product, Engineering, and Commercial teams, you’ll keep the team focused on what matters most to our users and the business, ensuring their work goes beyond maintaining data quality to actively improving the Citymapper experience and driving product growth.\n\n What You’ll Do \n\n \n \n Lead, coach, and develop a high-performing team of analysts, creating an environment where people can do their best work.\n\n\n\n \n Own data strategy and quality across your international portfolio, helping users rely on Citymapper every day.\n\n\n\n \n Partner with Product, Engineering, and Operations to set priorities and deliver improvements.\n\n\n\n \n Shape the team’s tools, workflows, and automation, including how AI can improve quality, efficiency, and scale.\n\n\n\n \n Turn complex datasets into actionable insights that inform decisions and improve the product.\n\n\n\n \n Support key delivery initiatives, coordinating across teams to keep work moving.\n\n\n\n \n Co-own product metrics related to data quality and the end-user experience, using them to identify opportunities and measure progress.\n\n\n\n \n \nWho You Are \n\n \n \n A strong operator: You have experience in operations, technical, or generalist roles. You're comfortable juggling competing priorities, working across teams, and finding a path forward when things aren't straightforward.\n\n\n\n \n Technically comfortable: You can engage with data and product work, dive into unfamiliar topics, and earn your team's trust without needing to be the most technical person in the room.\n\n\n\n \n A natural people leader: You know how to motivate people, give constructive feedback, and create an environment where your team can do their best work.\n\n\n\n \n A strong project manager: You can keep multiple workstreams organised, maintain momentum, and stay on top of the details.\n\n\n\n \n A clear communicator: You build trust quickly across teams and are equally comfortable in an engineering discussion or a commercial conversation.\n\n\n\n \n Bonus points if you have experience working with data, Python, and/or common transport data formats (GTFS, TransXChange, SIRI, HAFAS, etc.). It's not required, though. Curiosity and a willingness to learn matter more to us than checking every box on the job description.\n\n\n\n \n \nWhat We Offer \n\n \n \n Salary Range: £70,000-£85,000. Total compensation also includes equity. Final salary will be determined by the candidate’s experience, knowledge, and skills.\n\n\n\n \n Comprehensive benefits package, including generous paid parental leave, and health scheme offered through AXA\n\n\n\n \n A hybrid working model and a spacious office near Chancery Lane where you can enjoy weekly team lunches\n\n\n\n \n Partnership with YellowNest, a salary exchange benefit that helps reduce childcare fees for working parents\n\n\n\n \n Cycle to Work Scheme - multiple options via Green Commute Initiative (GCI)\n\n\n\n \n &nbsp;\n\n There has never been a more exciting time to be on the cutting edge of public mobility. Ready to join the ride?\n\n Via is an equal opportunity employer.\n\n &nbsp;"
+ },
+ "expected": {
+  "core_function": [
+   "Other",
+   "Business Operations"
+  ],
+  "seniority": [
+   "Manager"
+  ],
+  "people_mgmt_required": [
+   "Yes"
+  ],
+  "work_model": [
+   "Hybrid"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": 70000,
+   "max": 85000,
+   "currency": "GBP",
+   "basis": "base"
+  },
+  "decision": "Skip",
+  "skip_reasons": [
+   "PAY_BELOW",
+   "MGMT_REQUIRED",
+   "ROLE_MISMATCH"
+  ],
+  "fit_band": [
+   0,
+   60
+  ]
+ },
+ "notes": "Leads a team of transport data analysts. Pay tops out at GBP 85K.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded.",
+ "label_changes": [
+  {
+   "date": "2026-12-12",
+   "change": [
+    "band"
+   ],
+   "why": "Eval run 1: JD is silent on management, and the skill says silent = Unclear, so Unclear is accepted. Skip cases: fit band set to the criteria's own rule (60 or lower)."
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "monzo-senior-director-commercial-ops",
+ "split": "dev",
+ "input": {
+  "company": "Monzo",
+  "title": "Senior Director, Commercial Operations",
+  "location": "London / London",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8213285",
+  "salary": "",
+  "jd": "🚀 We’re on a mission to make money work for everyone. \n\n We’re waving goodbye to the complicated and confusing ways of traditional banking.\n\n After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp; personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and&nbsp; combine their pensions with us.&nbsp;\n\n With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!\n\n We’re not only about selling products - we want to solve problems and change lives through Monzo.\n\n \n &nbsp;\n 📍London | 💰£Competitive salary + equity + Incentive Awards tied to your performance +&nbsp; Benefits &nbsp; ✨\n\n Our Group Operations team \n\n At Monzo, our Operations team is the beating heart of how we serve millions of customers every day. With a 5,000-strong operational engine behind a fast-scaling digital bank, we’re on an ambitious mission to transform our operational economics and commercial performance as we globally scale, all while making banking effortless for our customers. Reporting directly to our Group Chief Operating Officer (GCOO), this role sits at the nerve centre of that transformation, acting as a bridge between Group Operations, General Managers and our Product Collectives, Finance and Risk.\n\n 🔑 You'll play a key role by… \n\n \n Shaping end-to-end commercial economics: Own the integrated GCOO P&amp;L and long-term unit-cost transformation plan, partnering with Finance to embed operational costs directly into the end-to-end P&amp;Ls.\n\n Acting as the commercial front door for new growth &amp; propositions: Partnering early with the likes of Product, Tech, and other Business Units to translate ambitious growth plans and product launches into clear demand, cost, customer, and risk trade-offs before decisions are locked in.\n\n Driving sustainable contact reduction &amp; strengthen Customer Experience (CX) intelligence: Lead and evolve our Customer Experience, Journeys &amp; Intelligence capability - turning customer feedback, complaints, and contact drivers into funded root-cause fixes that sustainably reduce contact demand.\n\n Bringing commercial discipline to Operations, Fraud, Financial Crime &amp; Disputes (FFD): Apply a sharp economic lens to the GCOO functions, helping leaders balance fraud losses, customer friction, regulatory controls, and operational cost.\n\n Holding the bar on investment and benefit realisation: Own commercial oversight and governance for material GCOO investments, challenging business cases under uncertainty and holding senior sponsors accountable for delivering promised outcomes.\n\n Rolling up your sleeves as a player-coach: Lead a lean, high-performing multidisciplinary team while happily diving into the detail yourself to build models, shape proposals, and sharpen how the wider leadership team makes choices.\n\n \n 🤩 We'd love to hear from you if... \n\n \n You’re a commercial operator with deep P&amp;L &amp; unit-economics experience: You’ve owned end-to-end operational economics, cost-to-serve transformation, and investment cases - and you’re just as comfortable building a model yourself as you are leading a team.\n\n You speak both 'commercial' and 'operations' fluently: Whether you come from high-growth tech, e-commerce, telco, or banking, you’ve navigated large-scale operational transformation and know how to translate product bets into real-world operational reality.\n\n You influence without needing formal authority: You’re a cross functional, high-credibility peer who can challenge assumptions, clarify tough trade-offs, and get things done in a variety of disciplines such as: Product, Tech, Finance and Risk as well as working collaboratively with various General Managers across the bank.\n\n You’re customer-obsessed and analytically sharp: You know how journey breakdowns and product choices drive contact demand and complaints, and you can make crisp decisions even when the data is imperfect.\n\n You understand the commercial trade-offs of regulated risk &amp; fraud: You’re comfortable weighing customer experience, operational cost, and loss prevention in complex environments like Fraud, Financial Crime, and Disputes.\n\n You thrive in fast-moving, evolving spaces: You bring pace, clarity, and structure where things are still being built, elevating the teams and leaders around you.\n\n You’re a strong people leader across specialist disciplines: You can lead and integrate several senior specialist functions, setting clear direction and empowering experts across commercial planning, CX intelligence, and portfolio assurance - while rolling up your sleeves where needed.\n\n \n Not ticking every box? That's totally okay! Studies show that women and people of colour might hesitate to apply unless they meet every single requirement. At Monzo, we're dedicated to creating a diverse and welcoming team. If you're passionate about this role and keen to learn and grow with us, we encourage you to apply—even if you don't have everything that's listed just yet. Drop us your application, we'd love to hear from you!\n\n 🙌 What's in it for you \n\n 💰 £Competitive salary + equity + Incentive Awards tied to your performance\n\n 📍This role can be based in our London office, but we're open to distributed working within the UK (with ad hoc meetings in London)\n\n ✅ We can sponsor your visa.&nbsp;\n\n ⏰ We offer flexible working hours and trust you to work enough hours to do your job well, and at times that suit you and your team.&nbsp;\n\n 📚 £1,000 learning budget each year to use on books, training courses and conferences.\n\n 🏡 We will set you up to work from home; all employees are given Macbooks and for fully remote workers we will provide extra support for your work-from-home setup.&nbsp;\n\n ➕ Plus lots more! Read our full list of benefits .\n\n 🌈 The application journey has 3 key steps: \n\n \n Recruiter Call\n\n Case Study\n\n Full Loop interviews\n\n \n This process should take around 3-4 weeks - your schedule is really important to us, so we promise to be as flexible as possible!&nbsp;\n\n We have some guidelines on using Artificial Intelligence (AI) to ace an application and interview at Monzo. You can read them here. \n \n\n The closing date for applications is: 11th December at 10am \n \n\n #LI-REMOTE\n\n #LI-LH\n \n Equal opportunities for everyone \n\n Diversity and inclusion are a priority for us and we’re making sure we have lots of support for all of our people to grow at Monzo. At Monzo, we’re embracing diversity by fostering an inclusive environment for all people to do the best work of their lives with us. This is integral to our mission of making money work for everyone. You can read more in our blog , 2026 Diversity and Inclusion Report and 2025 Gender Pay Gap Report. \n\n We’re an equal opportunity employer. All applicants will be considered for employment without attention to age, ethnicity, religion, sex, sexual orientation, gender identity, family or parental status, national origin, or veteran, neurodiversity or disability status.\n\n If you have a preferred name, please use it to apply. We don't need full or birth names at application stage."
+ },
+ "expected": {
+  "core_function": [
+   "Business Operations",
+   "Other"
+  ],
+  "seniority": [
+   "Director"
+  ],
+  "people_mgmt_required": [
+   "Yes"
+  ],
+  "work_model": [
+   "Hybrid",
+   "Fully Remote",
+   "Not Stated"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": null,
+   "max": null,
+   "currency": null,
+   "basis": null
+  },
+  "decision": "Skip",
+  "skip_reasons": [
+   "MGMT_REQUIRED"
+  ],
+  "fit_band": [
+   0,
+   60
+  ]
+ },
+ "notes": "Leads several senior specialist functions. 'GBP 1,000' style numbers are benefits.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded.",
+ "label_changes": [
+  {
+   "date": "2026-12-12",
+   "change": [
+    "band"
+   ],
+   "why": "Eval run 1: JD is silent on management, and the skill says silent = Unclear, so Unclear is accepted. Skip cases: fit band set to the criteria's own rule (60 or lower)."
+  }
+ ]
+}

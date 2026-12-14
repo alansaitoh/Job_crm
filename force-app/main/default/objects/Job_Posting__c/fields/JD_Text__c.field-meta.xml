@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>JD_Text__c</fullName>
+    <description>Raw job description text pulled from the ATS API. This is the input the LLM extraction reads, kept on the record so an extraction can always be reproduced from the exact text it saw.</description>
+    <label>JD Text</label>
+    <length>131072</length>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>12</visibleLines>
+</CustomField>

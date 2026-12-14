@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Decision__c</fullName>
+    <description>The one field Alan edits by hand. Everything else is loaded or derived.</description>
+    <externalId>false</externalId>
+    <label>Decision</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+                <value>
+                    <fullName>Undecided</fullName>
+                    <default>true</default>
+                    <label>Undecided</label>
+                </value>
+                <value>
+                    <fullName>Apply</fullName>
+                    <default>false</default>
+                    <label>Apply</label>
+                </value>
+                <value>
+                    <fullName>Applied</fullName>
+                    <default>false</default>
+                    <label>Applied</label>
+                </value>
+                <value>
+                    <fullName>Watch</fullName>
+                    <default>false</default>
+                    <label>Watch</label>
+                </value>
+                <value>
+                    <fullName>Skip</fullName>
+                    <default>false</default>
+                    <label>Skip</label>
+                </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

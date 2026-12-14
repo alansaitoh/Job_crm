@@ -1,0 +1,55 @@
+{
+ "id": "wise-senior-analytics-manager-platform",
+ "split": "holdout",
+ "input": {
+  "company": "Wise PLC",
+  "title": "Senior Analytics Manager - WISE Platform",
+  "location": "London, gb",
+  "url": "https://jobs.smartrecruiters.com/wise/744000161181159",
+  "salary": "",
+  "jd": "Wise is a global technology company, building the best way to move and manage the world’s money.\n\n Min fees. Max ease. Full speed. \n Whether people and businesses are sending money to another country, spending abroad, or making and receiving international payments, Wise is on a mission to make their lives easier and save them money.\n As part of our team, you will be helping us create an entirely new network for the world's money.\n\n For everyone, everywhere. \n ABOUT WISE PLATFORM\n\nWise Platform takes all of the world-class payments products Wise has built over the last 15 years and enables hundreds of millions of consumers and businesses to access them in the places where they already move and manage their money — with banks, fintechs and online platforms.\n More about our mission and what we offer .\nTHE ROLE \n\nWe’re looking for a Senior Product Analytics Manager [AL2] to lead analytics for our Online Platforms vertical. You’ll be at the centre of one of Wise Platform’s biggest growth opportunities, working with product, engineering, operations and commercial leaders to shape our product and go-to-market strategy. As part of the vertical leadership team, you’ll shape its priorities, building conviction through your insights and analysis and drive cross-functional stakeholders to action.\n This is a high-autonomy, high-impact role in a fast-scaling “start-up within a scale-up” environment. You’ll turn ambiguous problems into structured analysis, insights into compelling narratives and opportunities into high-conviction product bets.\n\nThe role will require you to be hands-on and develop a deep understanding of our products, partners and opportunity areas. You’ll own the verticals performance and be willing to get your hands dirty, helping analysts and cross-functional partners to work through some of the most complex and ambiguous problem areas.\n You’ll manage a team from day one, while building and scaling a high-performing product analytics function for the vertical. You’ll set a clear analytics vision and roadmap, develop analysts and establish the data, metrics and ways of working needed to support the vertical as it grows.\n You’ll help us answer questions such as: \n Where are our biggest product, growth and commercial opportunities?\n\n Who should we be building and selling our products and solutions for?\n\n What products should we build or improve to unlock growth?\n\n How can we reduce time to revenue and ensure partners scale effectively?\n\n Where is friction occurring across the onboarding and transaction lifecycle, and how should we address it?\n\n How should we position and prioritise our products to create the greatest long-term impact?\n\n How should we structure and resource our teams?\n\n WHAT YOU’LL BE DOING \n\n \n Own the vertical’s growth and performance end-to-end. You’ll define and proactively manage the vertical and sub-teams’ KPIs and metrics suite, ensuring there is a clear understanding of product performance. You’ll identify root causes, undertake deep dives and work with counterparts to turn your insights into actionable recommendations.\n\n Lead product discovery, market and opportunity sizing for product initiatives, understanding their short- and long-term impact against our KPIs. You’ll use this work to shape strategy, prioritise opportunities and influence product and commercial roadmaps.\n\n Build and scale a high-performing product analytics function as the vertical grows, setting its vision, priorities, operating model and ways of working. You’ll also build the analytics foundations needed to scale, including reliable data models, clear metric definitions and effective self-serve reporting.\n\n Lead, coach and develop a team of product analysts from day one, creating a high bar for analytical quality, commercial thinking and impact.\n\n Partner with product, engineering, operations and commercial leadership to turn complex analysis into compelling narratives and clear recommendations, influencing senior stakeholders and driving cross-functional teams to action.\nWHAT YOU’LL BRING \n You’re an experienced product analytics leader with a strong track record of building, managing and scaling high-performing analytics teams.\n\n You have experience working in high-growth B2B tech companies and have partnered closely with product, and preferably enterprise sales teams before.\n\n You have experience in fintech, preferably payments, or are excited to build an expert understanding of our products, partners and competitors.\n\n You’re commercially minded - able to translate analysis into impact and comfortable with opportunity sizing, forecasting, prioritisation and scenario modelling.\n\n You’re proficient in SQL and know your way around data pipeline management tools such as Snowflake, dbt, Git, Airflow, Python and Lightdash. You’re comfortable owning analytics from data transformation through to actionable insights.\n\n You’re an expert at crafting dashboards and visualisations that bring data to life, tell a clear story and offer diagnostic power.\n\n You’re solution-oriented and able to own projects from start to finish. You’re comfortable motivating stakeholders across Wise, negotiating priorities and timelines, and making things happen.\n\n You’re an excellent communicator, able to form your own opinions and articulate them effectively to influence senior stakeholders.\n\n You’re comfortable operating at both strategic and hands-on levels - setting the direction for the function while getting into the details when needed.\n\n PROCESS  \n 1) Screening call with recruiter - 30 mins\n 2) Take home Case Study - 7 days to submit\n 3) Technical Interview - 1.5 hours\n 4) Stakeholder Interview - 1 hour\n 5) Final Interview - 1 hour\nBENEFITS: \n 💰 Base salary of £105k - £150k (based on experience)\n 🚀 RSU's in a growing and publicly listed company \n 🌎 Work from (almost) anywhere in the world for up to 90 days a year\n 🏠 Flexible working - you’re trusted to do the right thing and be responsible\n 🏥 Private Medical Insurance + Life Insurance\n 🏋️ Discounted gym memberships and cycle to work scheme\n 🏝️ A paid 6-week sabbatical leave after four years \n 👶 26 weeks maternity leave at full pay\n 💪 An annual self-development budget\n 🚀 Annual Mission Days festival\n 🐶 Pet friendly offices \n  \n Find out more about our benefits in our London office. \n For everyone, everywhere. We're people building money without borders  — without judgement or prejudice, too. We believe teams are strongest when they are diverse, equitable and inclusive.\n We're proud to have a truly international team, and we celebrate our differences.\n\nInclusive teams help us live our values and make sure every Wiser feels respected, empowered to contribute towards our mission and able to progress in their careers.\n If you want to find out more about what it's like to work at Wise visit  Wise.Jobs .\n Keep up to date with life at Wise by following us on  LinkedIn  and  Instagram ."
+ },
+ "expected": {
+  "core_function": [
+   "GTM Analytics",
+   "Other"
+  ],
+  "seniority": [
+   "Senior Manager"
+  ],
+  "people_mgmt_required": [
+   "Yes"
+  ],
+  "work_model": [
+   "Not Stated"
+  ],
+  "office_days": [
+   null
+  ],
+  "salary": {
+   "min": 105000,
+   "max": 150000,
+   "currency": "GBP",
+   "basis": "base"
+  },
+  "decision": "Skip",
+  "skip_reasons": [
+   "MGMT_REQUIRED"
+  ],
+  "fit_band": [
+   0,
+   60
+  ]
+ },
+ "notes": "Manages a team from day one. Product analytics, so ROLE_MISMATCH is also fair.",
+ "provenance": "JD text from job-scout jobs_current.json (2026-12-12 run, cut at 8,000 chars). Labels by Claude in the JD評価 project, applying criteria.md as of 2026-12-12. Lists are accepted alternatives. decision null = not graded.",
+ "label_changes": [
+  {
+   "date": "2026-12-12",
+   "change": [
+    "band"
+   ],
+   "why": "Eval run 1: JD is silent on management, and the skill says silent = Unclear, so Unclear is accepted. Skip cases: fit band set to the criteria's own rule (60 or lower)."
+  }
+ ]
+}

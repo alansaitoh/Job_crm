@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Run_External_Id__c</fullName>
+    <description>UTC timestamp plus host. External ID so a retried run updates its own record.</description>
+    <externalId>true</externalId>
+    <label>Run External Id</label>
+    <length>64</length>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

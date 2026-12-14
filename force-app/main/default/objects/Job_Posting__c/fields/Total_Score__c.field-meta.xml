@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Score__c</fullName>
+    <description>One number per posting. Defaults to role fit, company standing and AI-nativeness weighted 50/30/20, falling back to role fit alone where the company has not been researched. Total_Score_Override__c replaces it when set. Total_Score_Basis__c says which applied.</description>
+    <externalId>false</externalId>
+    <formula>IF( NOT(ISBLANK(Total_Score_Override__c)), Total_Score_Override__c, IF( ISBLANK(Account__r.Company_Score__c), BLANKVALUE(Fit_Score_LLM__c, Score__c), ROUND( BLANKVALUE(Fit_Score_LLM__c, Score__c) * 0.5 + Account__r.Company_Score__c * 0.3 + BLANKVALUE(Account__r.AI_Score__c, Account__r.Company_Score__c) * 0.2, 0 ) ) )</formula>
+    <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
+    <label>Total Score</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

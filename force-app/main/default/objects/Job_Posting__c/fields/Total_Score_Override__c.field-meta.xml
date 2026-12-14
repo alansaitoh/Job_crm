@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Score_Override__c</fullName>
+    <description>Set this to replace the calculated Total Score for one posting. The computed value is the default, not the law: a weighted average cannot know that a role is an unusually good fit for the specific person doing the search. Leaving it blank restores the calculation.</description>
+    <externalId>false</externalId>
+    <label>Total Score Override</label>
+    <precision>3</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

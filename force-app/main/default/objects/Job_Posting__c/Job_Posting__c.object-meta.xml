@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <description>A live job posting collected automatically by job-scout. Upserted by a hash of the posting URL so the daily run never duplicates rows.</description>
+    <enableActivities>true</enableActivities>
+    <enableBulkApi>true</enableBulkApi>
+    <enableFeeds>false</enableFeeds>
+    <enableHistory>false</enableHistory>
+    <enableReports>true</enableReports>
+    <enableSearch>true</enableSearch>
+    <enableSharing>true</enableSharing>
+    <enableStreamingApi>true</enableStreamingApi>
+    <label>Job Posting</label>
+    <nameField>
+        <displayFormat>JOB-{00000}</displayFormat>
+        <label>Job Posting Number</label>
+        <type>AutoNumber</type>
+    </nameField>
+    <pluralLabel>Job Postings</pluralLabel>
+    <sharingModel>ReadWrite</sharingModel>
+</CustomObject>
